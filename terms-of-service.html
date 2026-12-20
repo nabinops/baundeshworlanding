@@ -1,84 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - Baundeshwor</title>
+    <title>Terms of Service — Baundeshwor</title>
+    <meta name="description" content="Read the Terms of Service for using the Baundeshwor Udhyog Pvt. Ltd. website and water supply enquiry portal.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="js/tailwind-config.js"></script>
     <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="antialiased overflow-x-hidden">
 
-    <!-- Navbar -->
-    <nav class="w-full z-50 glass-panel border-b border-gray-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20 items-center">
-                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
-                    <div class="w-10 h-10 rounded-xl bg-primary-500 flex items-center justify-center text-white font-bold text-xl">B</div>
-                    <span class="font-bold text-2xl tracking-tight text-gray-900">Baundeshwor</span>
+<body class="font-sans antialiased bg-canvas text-slate-700 overflow-x-hidden selection:bg-brand-100 selection:text-brand-900 min-h-screen flex flex-col">
+
+    <!-- Floating Liquidmorphism Navbar -->
+    <header class="fixed top-0 inset-x-0 z-50 px-3 sm:px-6 pt-3 sm:pt-4 pointer-events-none">
+        <nav id="site-navbar" aria-label="Primary navigation"
+            class="pointer-events-auto max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between rounded-2xl bg-white/65 backdrop-blur-xl border border-white/70 shadow-glass-sm transition-all duration-300">
+
+            <a href="index.html"
+                class="flex items-center gap-2.5 shrink-0 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white shadow-btn-brand">
+                    <i class="fa-solid fa-droplet text-sm" aria-hidden="true"></i>
+                </span>
+                <span class="flex flex-col leading-none">
+                    <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">Baundeshwor</span>
+                    <span class="text-[10px] font-semibold uppercase tracking-widest text-brand-600 mt-0.5 hidden sm:block">Pure Water Supply</span>
+                </span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-1 lg:gap-2">
+                <a href="index.html"
+                    class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-white/60 transition-all duration-200">
+                    Home
                 </a>
-                <div class="hidden md:flex space-x-8">
-                    <a href="index.html" class="text-gray-600 hover:text-primary-500 transition-colors">Home</a>
-                    <a href="privacy-policy.html" class="text-gray-600 hover:text-primary-500 transition-colors">Privacy</a>
-                    <a href="terms-of-service.html" class="text-primary-600 font-medium">Terms</a>
-                </div>
+                <a href="privacy-policy.html"
+                    class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-white/60 transition-all duration-200">
+                    Privacy
+                </a>
+                <a href="terms-of-service.html" aria-current="page"
+                    class="px-3.5 py-2 rounded-xl text-sm font-semibold text-brand-700 bg-brand-50/80 transition-all duration-200">
+                    Terms
+                </a>
+                <a href="index.html#contact"
+                    class="ml-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white text-sm font-semibold shadow-btn-brand transition-all duration-200">
+                    <span>Contact Us</span>
+                    <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <button type="button" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="md:hidden relative z-50 w-11 h-11 rounded-xl bg-white/70 border border-white/80 text-slate-800 flex items-center justify-center shadow-sm hover:bg-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" aria-hidden="true"
+        class="fixed inset-0 z-40 md:hidden bg-white/95 backdrop-blur-2xl transform translate-x-full opacity-0 pointer-events-none transition-all duration-300 ease-out flex flex-col justify-center px-6 py-24">
+        <div class="w-full max-w-sm mx-auto flex flex-col gap-3">
+            <a href="index.html"
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 border border-slate-100 text-slate-800 text-lg font-semibold">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-house w-5 text-center text-brand-500" aria-hidden="true"></i> Home</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
+            </a>
+            <a href="privacy-policy.html"
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 border border-slate-100 text-slate-800 text-lg font-semibold">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-shield-halved w-5 text-center text-brand-500" aria-hidden="true"></i> Privacy Policy</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
+            </a>
+            <a href="terms-of-service.html"
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-brand-50/90 border border-brand-100 text-brand-700 text-lg font-bold">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-file-contract w-5 text-center" aria-hidden="true"></i> Terms of Service</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-60" aria-hidden="true"></i>
+            </a>
+        </div>
+    </div>
+
+    <main class="flex-grow pt-28 sm:pt-32 pb-16 sm:pb-24 relative overflow-hidden">
+        <!-- Soft Ambient Background -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+            <div class="absolute -top-20 right-0 w-96 h-96 rounded-full bg-brand-200/35 blur-3xl"></div>
+            <div class="absolute bottom-20 -left-20 w-80 h-80 rounded-full bg-purity-200/25 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Header -->
+            <div class="text-center mb-10 sm:mb-12">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 border border-white shadow-glass-sm text-brand-700 text-xs font-bold uppercase tracking-widest mb-4">
+                    <i class="fa-solid fa-file-contract text-[11px]" aria-hidden="true"></i>
+                    Legal Documentation
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-3">
+                    Terms of Service
+                </h1>
+                <p class="inline-flex items-center gap-2 text-sm font-medium text-slate-500">
+                    <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                    Last updated: June 21, 2026
+                </p>
+            </div>
+
+            <!-- Glass Document Card -->
+            <article class="rounded-3xl bg-white/80 backdrop-blur-xl border border-white/90 shadow-glass-lg p-6 sm:p-10 lg:p-12 space-y-8">
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                    Please read these Terms of Service ("Terms", "Terms of Service") carefully before using the Baundeshwor website (the "Service") operated by Baundeshwor ("us", "we", or "our").
+                </p>
+
+                <section class="pt-6 border-t border-slate-100">
+                    <h2 class="flex items-center gap-3 text-xl sm:text-2xl font-bold text-slate-900 mb-3 tracking-tight">
+                        <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 text-sm font-extrabold flex items-center justify-center shrink-0">1</span>
+                        Agreement to Terms
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        By accessing or using the Service you agree to be bound by these Terms. If you disagree with any part of the terms then you may not access the Service.
+                    </p>
+                </section>
+
+                <section class="pt-6 border-t border-slate-100">
+                    <h2 class="flex items-center gap-3 text-xl sm:text-2xl font-bold text-slate-900 mb-3 tracking-tight">
+                        <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 text-sm font-extrabold flex items-center justify-center shrink-0">2</span>
+                        Intellectual Property
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        The Service and its original content, features and functionality are and will remain the exclusive property of Baundeshwor and its licensors. The Service is protected by copyright, trademark, and other laws of both the United States and foreign countries.
+                    </p>
+                </section>
+
+                <section class="pt-6 border-t border-slate-100">
+                    <h2 class="flex items-center gap-3 text-xl sm:text-2xl font-bold text-slate-900 mb-3 tracking-tight">
+                        <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 text-sm font-extrabold flex items-center justify-center shrink-0">3</span>
+                        Links To Other Web Sites
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed mb-3">
+                        Our Service may contain links to third-party web sites or services that are not owned or controlled by Baundeshwor.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Baundeshwor has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third party web sites or services. You further acknowledge and agree that Baundeshwor shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, goods or services available on or through any such web sites or services.
+                    </p>
+                </section>
+
+                <section class="pt-6 border-t border-slate-100">
+                    <h2 class="flex items-center gap-3 text-xl sm:text-2xl font-bold text-slate-900 mb-3 tracking-tight">
+                        <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 text-sm font-extrabold flex items-center justify-center shrink-0">4</span>
+                        Termination
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed mb-3">
+                        We may terminate or suspend access to our Service immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        All provisions of the Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity and limitations of liability.
+                    </p>
+                </section>
+
+                <section class="pt-6 border-t border-slate-100">
+                    <h2 class="flex items-center gap-3 text-xl sm:text-2xl font-bold text-slate-900 mb-3 tracking-tight">
+                        <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 text-sm font-extrabold flex items-center justify-center shrink-0">5</span>
+                        Changes
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material we will try to provide at least 30 days notice prior to any new terms taking effect. What constitutes a material change will be determined at our sole discretion.
+                    </p>
+                </section>
+
+                <section class="pt-6 border-t border-slate-100">
+                    <h2 class="flex items-center gap-3 text-xl sm:text-2xl font-bold text-slate-900 mb-3 tracking-tight">
+                        <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand-600 text-sm font-extrabold flex items-center justify-center shrink-0">6</span>
+                        Contact Us
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        If you have any questions about these Terms, please contact us at:
+                    </p>
+                    <a href="mailto:legal@baundeshwor.com"
+                        class="inline-flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-brand-50/80 hover:bg-brand-100/80 border border-brand-200/70 text-brand-800 font-semibold text-sm transition-colors">
+                        <i class="fa-solid fa-envelope text-brand-600" aria-hidden="true"></i>
+                        legal@baundeshwor.com
+                    </a>
+                </section>
+            </article>
+
+            <div class="mt-8 text-center">
+                <a href="index.html"
+                    class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-brand-700 transition-colors">
+                    <i class="fa-solid fa-arrow-left text-xs" aria-hidden="true"></i>
+                    Back to Home
+                </a>
             </div>
         </div>
-    </nav>
-
-    <!-- Page Header -->
-    <section class="py-16 bg-gradient-to-b from-primary-50 to-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4 tracking-tight">Terms of Service</h1>
-            <p class="text-lg text-gray-500">Last updated: June 21, 2026</p>
-        </div>
-    </section>
-
-    <!-- Content -->
-    <section class="py-12 pb-24 bg-white">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 prose">
-            <p>Please read these Terms of Service ("Terms", "Terms of Service") carefully before using the Baundeshwor website (the "Service") operated by Baundeshwor ("us", "we", or "our").</p>
-
-            <h2>1. Agreement to Terms</h2>
-            <p>By accessing or using the Service you agree to be bound by these Terms. If you disagree with any part of the terms then you may not access the Service.</p>
-
-            <h2>2. Intellectual Property</h2>
-            <p>The Service and its original content, features and functionality are and will remain the exclusive property of Baundeshwor and its licensors. The Service is protected by copyright, trademark, and other laws of both the United States and foreign countries.</p>
-
-            <h2>3. Links To Other Web Sites</h2>
-            <p>Our Service may contain links to third-party web sites or services that are not owned or controlled by Baundeshwor.</p>
-            <p>Baundeshwor has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third party web sites or services. You further acknowledge and agree that Baundeshwor shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, goods or services available on or through any such web sites or services.</p>
-
-            <h2>4. Termination</h2>
-            <p>We may terminate or suspend access to our Service immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms.</p>
-            <p>All provisions of the Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity and limitations of liability.</p>
-
-            <h2>5. Changes</h2>
-            <p>We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material we will try to provide at least 30 days notice prior to any new terms taking effect. What constitutes a material change will be determined at our sole discretion.</p>
-            
-            <h2>6. Contact Us</h2>
-            <p>If you have any questions about these Terms, please contact us at:</p>
-            <p><strong>Email:</strong> legal@baundeshwor.com</p>
-        </div>
-    </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-gray-200 py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-2">
-                <div class="w-8 h-8 rounded-lg bg-primary-500 flex items-center justify-center text-white font-bold">B</div>
-                <span class="font-bold text-xl text-gray-900">Baundeshwor</span>
+    <footer class="bg-white/75 backdrop-blur-xl border-t border-white/90 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <a href="index.html" class="inline-flex items-center gap-2">
+                <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white shadow-sm">
+                    <i class="fa-solid fa-droplet text-xs" aria-hidden="true"></i>
+                </span>
+                <span class="font-extrabold text-lg text-slate-900 tracking-tight">Baundeshwor</span>
+            </a>
+            <div class="flex items-center gap-6 text-sm font-medium text-slate-500">
+                <a href="privacy-policy.html" class="hover:text-brand-600 transition-colors">Privacy Policy</a>
+                <a href="terms-of-service.html" class="text-brand-700 font-semibold">Terms of Service</a>
             </div>
-            <div class="flex space-x-6">
-                <a href="privacy-policy.html" class="text-gray-500 hover:text-primary-600 transition-colors">Privacy Policy</a>
-                <a href="terms-of-service.html" class="text-gray-500 hover:text-primary-600 transition-colors">Terms of Service</a>
-            </div>
-            <p class="text-gray-400 text-sm">© 2026 Baundeshwor. All rights reserved.</p>
+            <p class="text-slate-500 text-xs sm:text-sm">&copy; 2026 Baundeshwor Udhyog Pvt. Ltd. All rights reserved.</p>
         </div>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
+
 </html>

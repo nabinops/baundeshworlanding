@@ -4,1545 +4,1172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Baundeshwor - Home</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    <title>Baundeshwor — Premium Water Supply &amp; Custom Branded Bottles</title>
+    <meta name="description"
+        content="ISO 9001 certified water supply and purification by Baundeshwor Udhyog Pvt. Ltd. Custom branded water bottles, 20L jars, event packages, and monthly delivery across Kathmandu Valley.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/tailwind-config.js"></script>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body class="antialiased overflow-x-hidden">
+<body class="font-sans antialiased bg-canvas text-slate-700 overflow-x-hidden selection:bg-brand-100 selection:text-brand-900">
 
-    <!-- Navbar -->
-    <nav class="fixed w-full z-50 glass-panel border-b border-gray-200">
-        <div
-            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[80px] md:h-[72px] flex justify-between items-center relative">
-            <!-- Brand -->
+    <!-- Skip to content link for keyboard accessibility -->
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2.5 focus:rounded-xl focus:bg-brand-600 focus:text-white focus:font-semibold focus:shadow-lg">
+        Skip to main content
+    </a>
+
+    <!-- Floating Liquidmorphism Navbar -->
+    <header class="fixed top-0 inset-x-0 z-50 px-3 sm:px-6 pt-3 sm:pt-4 pointer-events-none">
+        <nav id="site-navbar" aria-label="Primary navigation"
+            class="pointer-events-auto max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between rounded-2xl bg-white/65 backdrop-blur-xl border border-white/70 shadow-glass-sm transition-all duration-300">
+
+            <!-- Brand Mark -->
             <a href="index.html"
-                class="flex-shrink-0 flex items-center gap-2.5 text-xl font-extrabold text-gray-900 tracking-tight transition-transform">
-                <div class="w-8 h-8 rounded-lg bg-secondary-500 flex items-center justify-center shadow-sm">
-                    <i class="fa-solid fa-droplet text-white text-sm"></i>
-                </div>
-                <span>Baundeshwor</span>
+                class="flex items-center gap-2.5 shrink-0 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                <span
+                    class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white shadow-btn-brand">
+                    <i class="fa-solid fa-droplet text-sm" aria-hidden="true"></i>
+                </span>
+                <span class="flex flex-col leading-none">
+                    <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">Baundeshwor</span>
+                    <span class="text-[10px] font-semibold uppercase tracking-widest text-brand-600 mt-0.5 hidden sm:block">Pure Water Supply</span>
+                </span>
             </a>
 
-            <!-- Desktop nav -->
-            <div class="hidden md:flex space-x-6 lg:space-x-8 items-center">
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-1 lg:gap-2">
                 <a href="#home"
-                    class="desktop-nav-link text-secondary-600 font-bold hover:text-secondary-500 transition-colors text-sm px-2 py-1 relative">
+                    class="desktop-nav-link relative px-3.5 py-2 rounded-xl text-sm font-semibold text-brand-700 bg-brand-50/80 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
                     Home
                     <span
-                        class="absolute bottom-0 left-0 w-full h-0.5 bg-secondary-500 rounded-full transition-all duration-300"></span>
+                        class="nav-indicator absolute bottom-1 inset-x-3.5 h-0.5 rounded-full bg-brand-600 transition-all duration-300 origin-center opacity-100 scale-x-100"></span>
                 </a>
                 <a href="#services"
-                    class="desktop-nav-link text-gray-700 font-semibold hover:text-secondary-500 transition-colors text-sm px-2 py-1 relative">
+                    class="desktop-nav-link relative px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-white/60 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
                     Services
                     <span
-                        class="absolute bottom-0 left-0 w-0 h-0.5 bg-secondary-500 rounded-full transition-all duration-300"></span>
+                        class="nav-indicator absolute bottom-1 inset-x-3.5 h-0.5 rounded-full bg-brand-600 transition-all duration-300 origin-center opacity-0 scale-x-0"></span>
                 </a>
                 <a href="#products"
-                    class="desktop-nav-link text-gray-700 font-semibold hover:text-secondary-500 transition-colors text-sm px-2 py-1 relative">
+                    class="desktop-nav-link relative px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-white/60 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
                     Products
                     <span
-                        class="absolute bottom-0 left-0 w-0 h-0.5 bg-secondary-500 rounded-full transition-all duration-300"></span>
+                        class="nav-indicator absolute bottom-1 inset-x-3.5 h-0.5 rounded-full bg-brand-600 transition-all duration-300 origin-center opacity-0 scale-x-0"></span>
                 </a>
                 <a href="#founder"
-                    class="desktop-nav-link text-gray-700 font-semibold hover:text-secondary-500 transition-colors text-sm px-2 py-1 relative">
+                    class="desktop-nav-link relative px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-white/60 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
                     About Us
                     <span
-                        class="absolute bottom-0 left-0 w-0 h-0.5 bg-secondary-500 rounded-full transition-all duration-300"></span>
+                        class="nav-indicator absolute bottom-1 inset-x-3.5 h-0.5 rounded-full bg-brand-600 transition-all duration-300 origin-center opacity-0 scale-x-0"></span>
                 </a>
                 <a href="#contact"
-                    class="desktop-nav-link text-gray-700 font-semibold hover:text-secondary-500 transition-colors text-sm px-2 py-1 relative">
+                    class="desktop-nav-link relative px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brand-700 hover:bg-white/60 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
                     Contact
                     <span
-                        class="absolute bottom-0 left-0 w-0 h-0.5 bg-secondary-500 rounded-full transition-all duration-300"></span>
+                        class="nav-indicator absolute bottom-1 inset-x-3.5 h-0.5 rounded-full bg-brand-600 transition-all duration-300 origin-center opacity-0 scale-x-0"></span>
                 </a>
 
                 <a href="#contact"
-                    class="ml-2 px-4 py-2.5 bg-secondary-500 hover:bg-secondary-600 text-white rounded-lg text-sm font-bold transition-all shadow-sm">
-                    Get Quote
+                    class="ml-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white text-sm font-semibold shadow-btn-brand hover:shadow-btn-brand-lg hover:-translate-y-0.5 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2">
+                    <span>Get Quote</span>
+                    <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
                 </a>
             </div>
 
-            <!-- Mobile toggle -->
-            <button id="mobile-menu-btn" class="md:hidden text-2xl text-gray-800 p-2 z-50 relative">
-                <i class="fa-solid fa-bars transition-transform duration-300" id="mobile-menu-icon"></i>
+            <!-- Mobile Drawer Toggle -->
+            <button type="button" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="md:hidden relative z-50 w-11 h-11 rounded-xl bg-white/70 border border-white/80 text-slate-800 flex items-center justify-center shadow-sm hover:bg-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
             </button>
-        </div>
+        </nav>
+    </header>
 
-        <!-- Mobile nav dropdown -->
-        <div id="mobile-menu"
-            class="fixed inset-0 bg-white z-40 transform translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col items-center justify-center space-y-8 min-h-screen">
-            <a href="index.html" class="mobile-link text-2xl font-bold text-secondary-600">Home</a>
+    <!-- Full-screen Mobile Navigation Drawer -->
+    <div id="mobile-menu" aria-hidden="true"
+        class="fixed inset-0 z-40 md:hidden bg-white/95 backdrop-blur-2xl transform translate-x-full opacity-0 pointer-events-none transition-all duration-300 ease-out flex flex-col justify-center px-6 py-24">
+        <div class="w-full max-w-sm mx-auto flex flex-col gap-3">
+            <a href="#home"
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-brand-50/90 border border-brand-100 text-brand-700 text-lg font-bold transition-colors">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-house w-5 text-center" aria-hidden="true"></i> Home</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-60" aria-hidden="true"></i>
+            </a>
             <a href="#services"
-                class="mobile-link text-2xl font-bold text-gray-800 hover:text-secondary-500">Services</a>
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 hover:bg-brand-50/70 border border-slate-100 text-slate-800 hover:text-brand-700 text-lg font-semibold transition-colors">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-droplet w-5 text-center text-brand-500" aria-hidden="true"></i> Services</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
+            </a>
             <a href="#products"
-                class="mobile-link text-2xl font-bold text-gray-800 hover:text-secondary-500">Products</a>
-            <a href="#founder" class="mobile-link text-2xl font-bold text-gray-800 hover:text-secondary-500">About
-                Us</a>
-            <a href="#contact" class="mobile-link text-2xl font-bold text-gray-800 hover:text-secondary-500">Contact</a>
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 hover:bg-brand-50/70 border border-slate-100 text-slate-800 hover:text-brand-700 text-lg font-semibold transition-colors">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-bottle-water w-5 text-center text-brand-500" aria-hidden="true"></i> Products</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
+            </a>
+            <a href="#founder"
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 hover:bg-brand-50/70 border border-slate-100 text-slate-800 hover:text-brand-700 text-lg font-semibold transition-colors">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-user-tie w-5 text-center text-brand-500" aria-hidden="true"></i> About Us</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
+            </a>
             <a href="#contact"
-                class="mobile-link mt-4 px-8 py-4 bg-secondary-500 text-white rounded-xl text-xl font-bold shadow-lg">Get
-                Quote</a>
-        </div>
-    </nav>
+                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 hover:bg-brand-50/70 border border-slate-100 text-slate-800 hover:text-brand-700 text-lg font-semibold transition-colors">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-envelope w-5 text-center text-brand-500" aria-hidden="true"></i> Contact</span>
+                <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
+            </a>
 
-    <!-- Hero Section -->
-    <section
-        class="relative pt-32 pb-12 lg:pt-40 lg:pb-16 flex flex-col overflow-hidden bg-gradient-to-br from-secondary-50 via-white to-secondary-100/40 text-gray-900"
-        id="home">
-        <div class="absolute inset-0 opacity-40 pointer-events-none -z-10 overflow-hidden">
-            <div class="absolute top-[-10%] right-[-5%] w-96 h-96 rounded-full bg-secondary-200 blur-3xl"></div>
-            <div class="absolute bottom-[-10%] left-[-5%] w-96 h-96 rounded-full bg-secondary-300 blur-3xl"></div>
-            <!-- Bubbles -->
-            <div class="bubble w-4 h-4 left-[5%]" style="animation-duration: 8s; animation-delay: 1s;"></div>
-            <div class="bubble w-8 h-8 left-[15%]" style="animation-duration: 12s; animation-delay: 3s;"></div>
-            <div class="bubble w-3 h-3 left-[25%]" style="animation-duration: 7s; animation-delay: 2s;"></div>
-            <div class="bubble w-6 h-6 left-[35%]" style="animation-duration: 10s; animation-delay: 5s;"></div>
-            <div class="bubble w-10 h-10 left-[45%]" style="animation-duration: 9s; animation-delay: 0s;"></div>
-            <div class="bubble w-5 h-5 left-[55%]" style="animation-duration: 15s; animation-delay: 4s;"></div>
-            <div class="bubble w-7 h-7 left-[65%]" style="animation-duration: 6s; animation-delay: 2s;"></div>
-            <div class="bubble w-4 h-4 left-[75%]" style="animation-duration: 11s; animation-delay: 1s;"></div>
-            <div class="bubble w-9 h-9 left-[85%]" style="animation-duration: 8s; animation-delay: 4s;"></div>
-            <div class="bubble w-3 h-3 left-[95%]" style="animation-duration: 14s; animation-delay: 3s;"></div>
-        </div>
+            <a href="#contact"
+                class="mobile-link mt-4 flex items-center justify-center gap-2.5 w-full py-4 rounded-2xl bg-gradient-to-r from-brand-500 to-brand-600 text-white text-base font-bold shadow-btn-brand-lg">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                <span>Get a Free Quote</span>
+            </a>
 
-        <div class="flex-grow flex items-center justify-center w-full relative z-10 mb-16">
-            <div class="max-w-7xl mx-auto px-4 md:px-6 grid md:grid-cols-2 gap-6 md:gap-12 items-center">
-                <div class="flex flex-col gap-6 animate-fade-in">
-                    <span
-                        class="inline-flex items-center gap-2 bg-secondary-50 border border-secondary-200 text-secondary-700 px-4 py-2 rounded-full w-max text-sm font-semibold tracking-wider">
-                        <i class="fa-solid fa-award"></i> ISO 9001 Certified Water Supplier
-                    </span>
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
-                        Premium Water Supply <br>
+            <div class="mt-6 pt-6 border-t border-slate-200/80 flex items-center justify-center gap-6 text-sm font-medium text-slate-500">
+                <a href="privacy-policy.html" class="hover:text-brand-600 transition-colors">Privacy Policy</a>
+                <span class="w-1 h-1 rounded-full bg-slate-300" aria-hidden="true"></span>
+                <a href="terms-of-service.html" class="hover:text-brand-600 transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section id="home"
+            class="relative pt-28 sm:pt-32 lg:pt-36 pb-10 sm:pb-14 overflow-hidden bg-gradient-to-br from-brand-50 via-canvas to-purity-50/50">
+
+            <!-- Ambient Lighting & Subtle Rising Bubbles -->
+            <div class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+                <div class="absolute -top-24 -right-24 w-[28rem] h-[28rem] rounded-full bg-brand-200/45 blur-3xl"></div>
+                <div class="absolute top-1/3 -left-24 w-96 h-96 rounded-full bg-purity-200/35 blur-3xl"></div>
+                <div class="absolute -bottom-24 right-1/4 w-80 h-80 rounded-full bg-brand-100/60 blur-3xl"></div>
+
+                <!-- Liquid bubbles (pure Tailwind classes, no inline styles) -->
+                <div class="absolute -bottom-8 left-[6%] w-3.5 h-3.5 rounded-full bg-gradient-to-tr from-brand-300/30 to-white/90 border border-white/80 animate-bubble-1"></div>
+                <div class="absolute -bottom-8 left-[16%] w-6 h-6 rounded-full bg-gradient-to-tr from-brand-300/25 to-white/85 border border-white/80 animate-bubble-2"></div>
+                <div class="absolute -bottom-8 left-[29%] w-3 h-3 rounded-full bg-gradient-to-tr from-purity-300/25 to-white/90 border border-white/80 animate-bubble-3"></div>
+                <div class="absolute -bottom-8 left-[44%] w-5 h-5 rounded-full bg-gradient-to-tr from-brand-300/25 to-white/85 border border-white/80 animate-bubble-4"></div>
+                <div class="absolute -bottom-8 left-[58%] w-7 h-7 rounded-full bg-gradient-to-tr from-brand-200/30 to-white/80 border border-white/80 animate-bubble-5"></div>
+                <div class="absolute -bottom-8 left-[71%] w-4 h-4 rounded-full bg-gradient-to-tr from-purity-200/30 to-white/90 border border-white/80 animate-bubble-6"></div>
+                <div class="absolute -bottom-8 left-[83%] w-6 h-6 rounded-full bg-gradient-to-tr from-brand-300/25 to-white/85 border border-white/80 animate-bubble-7"></div>
+                <div class="absolute -bottom-8 left-[93%] w-3.5 h-3.5 rounded-full bg-gradient-to-tr from-brand-300/30 to-white/90 border border-white/80 animate-bubble-8"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-12 lg:mb-16">
+
+                    <!-- Hero Copy -->
+                    <div class="lg:col-span-7 flex flex-col items-start gap-6 opacity-0 animate-fade-up">
                         <span
-                            class="text-transparent bg-clip-text bg-gradient-to-r from-secondary-600 to-primary-600">&amp;
-                            Purification</span>
-                    </h1>
-                    <p class="text-gray-600 text-lg lg:text-xl leading-relaxed max-w-xl">
-                        Custom branded water bottles &amp; jars for hotels, restaurants, events, and corporate
-                        businesses. Pure quality, delivered fresh daily to your doorstep.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4 mt-4 w-full sm:w-auto">
-                        <a href="#contact"
-                            class="px-8 py-4 bg-secondary-600 hover:bg-secondary-700 text-white rounded-lg font-semibold shadow-lg shadow-secondary-500/20 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-paper-plane"></i> Get a Free Quote
-                        </a>
-                        <a href="#products"
-                            class="px-8 py-4 bg-gray-100 hover:bg-gray-200 border border-gray-200 text-gray-800 rounded-lg font-semibold transition-all flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-eye"></i> View Products
-                        </a>
+                            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/75 backdrop-blur-lg border border-white/80 shadow-glass-sm text-brand-700 text-xs sm:text-sm font-semibold tracking-wide">
+                            <span class="w-2 h-2 rounded-full bg-purity-500 animate-pulse" aria-hidden="true"></span>
+                            <i class="fa-solid fa-certificate text-brand-500" aria-hidden="true"></i>
+                            ISO 9001 Certified Water Supplier
+                        </span>
+
+                        <h1 class="text-4xl sm:text-5xl lg:text-[3.75rem] font-extrabold leading-[1.1] tracking-tight text-slate-900">
+                            Premium Water Supply
+                            <span
+                                class="block text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-brand-500 to-purity-600">
+                                &amp; Purification
+                            </span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg lg:text-xl font-normal text-slate-600 leading-relaxed max-w-xl">
+                            Custom branded water bottles &amp; jars for hotels, restaurants, events, and corporate
+                            businesses. Pure quality, delivered fresh daily to your doorstep.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-3.5 sm:gap-4 w-full sm:w-auto pt-1">
+                            <a href="#contact"
+                                class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white text-base font-semibold shadow-btn-brand hover:shadow-btn-brand-lg hover:-translate-y-0.5 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2">
+                                <i class="fa-solid fa-paper-plane text-sm" aria-hidden="true"></i>
+                                <span>Get a Free Quote</span>
+                            </a>
+                            <a href="#products"
+                                class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white/75 hover:bg-white/95 backdrop-blur-lg border border-white/90 text-slate-800 text-base font-semibold shadow-glass-sm hover:shadow-glass hover:-translate-y-0.5 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2">
+                                <i class="fa-solid fa-bottle-water text-brand-600 text-sm" aria-hidden="true"></i>
+                                <span>View Products</span>
+                            </a>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-sm font-medium text-slate-500">
+                            <span class="inline-flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-purity-500" aria-hidden="true"></i>
+                                Same-day Kathmandu delivery
+                            </span>
+                            <span class="inline-flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-purity-500" aria-hidden="true"></i>
+                                Custom hotel &amp; event labels
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Hero Liquidmorphism Layered Showcase (Desktop / Large Tablet) -->
+                    <div class="hidden lg:flex lg:col-span-5 justify-center items-center relative opacity-0 animate-fade-up-1">
+                        <div class="relative w-full max-w-md aspect-square flex items-center justify-center">
+                            <!-- Soft glowing halo behind card -->
+                            <div class="absolute inset-6 rounded-full bg-gradient-to-tr from-brand-300/40 via-brand-200/30 to-purity-200/40 blur-2xl" aria-hidden="true"></div>
+
+                            <!-- Main Frosted Showcase Card -->
+                            <div class="relative w-full rounded-4xl bg-white/65 backdrop-blur-2xl border border-white/80 shadow-glass-lg p-7 animate-float-slow">
+                                <div class="flex items-center justify-between mb-6">
+                                    <div class="flex items-center gap-3">
+                                        <span class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 text-white flex items-center justify-center shadow-btn-brand">
+                                            <i class="fa-solid fa-droplet text-lg" aria-hidden="true"></i>
+                                        </span>
+                                        <div>
+                                            <p class="text-xs font-bold uppercase tracking-wider text-brand-600">Purity Standard</p>
+                                            <p class="text-base font-extrabold text-slate-900">ISO 9001 Verified</p>
+                                        </div>
+                                    </div>
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purity-50 border border-purity-200/80 text-purity-700 text-xs font-bold">
+                                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Safe
+                                    </span>
+                                </div>
+
+                                <!-- Visual Purity Ring -->
+                                <div class="rounded-3xl bg-gradient-to-br from-brand-50/90 to-white/90 border border-white p-6 flex items-center gap-5 mb-5">
+                                    <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-brand-500/15 to-purity-500/15 border border-brand-200/60 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-bottle-water text-4xl text-brand-600" aria-hidden="true"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-semibold text-slate-500">Multi-Stage Filtration</p>
+                                        <p class="text-2xl font-extrabold text-slate-900 tracking-tight">Crystal Pure</p>
+                                        <p class="text-xs font-medium text-slate-500 mt-1">RO · UV · Ozonized daily batches</p>
+                                    </div>
+                                </div>
+
+                                <!-- Compact Solution Pills -->
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div class="rounded-2xl bg-white/80 border border-white/90 p-3.5 shadow-glass-sm">
+                                        <i class="fa-solid fa-wine-bottle text-brand-600 text-base mb-1.5" aria-hidden="true"></i>
+                                        <p class="text-xs font-medium text-slate-500">Custom Labels</p>
+                                        <p class="text-sm font-bold text-slate-900">500 ml &amp; 1 L</p>
+                                    </div>
+                                    <div class="rounded-2xl bg-white/80 border border-white/90 p-3.5 shadow-glass-sm">
+                                        <i class="fa-solid fa-jug-detergent text-purity-600 text-base mb-1.5" aria-hidden="true"></i>
+                                        <p class="text-xs font-medium text-slate-500">Bulk Supply</p>
+                                        <p class="text-sm font-bold text-slate-900">20 Litre Jars</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Accent Pill -->
+                            <div class="absolute -bottom-3 -left-5 rounded-2xl bg-white/85 backdrop-blur-xl border border-white shadow-glass px-4 py-3 flex items-center gap-3 animate-float-slow-delayed">
+                                <span class="w-9 h-9 rounded-xl bg-purity-100 text-purity-700 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-truck-fast text-sm" aria-hidden="true"></i>
+                                </span>
+                                <div class="leading-tight">
+                                    <p class="text-xs font-bold text-slate-900">Express Fleet</p>
+                                    <p class="text-[11px] font-medium text-slate-500">50+ Active Vehicles</p>
+                                </div>
+                            </div>
+
+                            <!-- Floating Top-Right Trust Pill -->
+                            <div class="absolute -top-3 -right-3 rounded-2xl bg-white/85 backdrop-blur-xl border border-white shadow-glass px-4 py-2.5 flex items-center gap-2">
+                                <i class="fa-solid fa-star text-amber-400 text-sm" aria-hidden="true"></i>
+                                <span class="text-xs font-extrabold text-slate-900">1,000+ Clients</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <div class="hidden md:flex justify-center items-center relative animate-fade-in delay-100">
-                    <div
-                        class="w-72 h-72 rounded-full bg-secondary-50 border border-secondary-200/50 flex items-center justify-center shadow-xl relative animate-pulse">
-                        <i class="fa-solid fa-droplet text-8xl text-secondary-500"></i>
-                        <div class="absolute inset-0 rounded-full border border-secondary-300/30 animate-ping"
-                            style="animation-duration: 2s;"></div>
+                <!-- Liquidmorphism Stats Bar -->
+                <div data-stats-container
+                    class="rounded-3xl bg-white/65 backdrop-blur-xl border border-white/80 shadow-glass p-6 sm:p-8 opacity-0 animate-fade-up-2">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 lg:divide-x lg:divide-slate-200/70">
+                        <div class="flex flex-col items-center text-center px-2">
+                            <span class="w-11 h-11 rounded-2xl bg-purity-50 border border-purity-100 text-purity-600 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+                            </span>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                                <span class="stat-counter" data-target="50">0</span>+
+                            </h3>
+                            <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-1">Delivery Vehicles</p>
+                        </div>
+
+                        <div class="flex flex-col items-center text-center px-2">
+                            <span class="w-11 h-11 rounded-2xl bg-brand-50 border border-brand-100 text-brand-600 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-users" aria-hidden="true"></i>
+                            </span>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                                <span class="stat-counter" data-target="1000">0</span>+
+                            </h3>
+                            <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-1">Happy Clients</p>
+                        </div>
+
+                        <div class="flex flex-col items-center text-center px-2">
+                            <span class="w-11 h-11 rounded-2xl bg-sky-50 border border-sky-100 text-sky-600 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-bottle-water" aria-hidden="true"></i>
+                            </span>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                                <span class="stat-counter" data-target="5">0</span>M+
+                            </h3>
+                            <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-1">Liters Delivered</p>
+                        </div>
+
+                        <div class="flex flex-col items-center text-center px-2">
+                            <span class="w-11 h-11 rounded-2xl bg-rose-50 border border-rose-100 text-rose-500 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            </span>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                                <span class="stat-counter" data-target="20">0</span>+
+                            </h3>
+                            <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-1">Locations</p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div
-            class="w-full bg-white/60 backdrop-blur-md border-y border-gray-200 py-6 relative z-10 animate-fade-in delay-200">
-            <div class="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
-                <div class="text-center">
-                    <i class="fa-solid fa-truck text-3xl mb-2 text-emerald-500"></i>
-                    <div class="text-gray-900">
-                        <h3 class="text-3xl font-bold text-gray-900"><span class="stat-counter" data-target="50">0</span>+</h3>
-                        <p class="text-gray-500 text-sm font-medium uppercase tracking-wider">Delivery Vehicles</p>
-                    </div>
-                </div>
-                <div class="text-center">
-                    <i class="fa-solid fa-users text-3xl mb-2 text-blue-500"></i>
-                    <div class="text-gray-900">
-                        <h3 class="text-3xl font-bold text-gray-900"><span class="stat-counter" data-target="1000">0</span>+</h3>
-                        <p class="text-gray-500 text-sm font-medium uppercase tracking-wider">Happy Clients</p>
-                    </div>
-                </div>
-                <div class="text-center">
-                    <i class="fa-solid fa-bottle-water text-3xl mb-2 text-secondary-500"></i>
-                    <div class="text-gray-900">
-                        <h3 class="text-3xl font-bold text-gray-900"><span class="stat-counter" data-target="5">0</span>M+</h3>
-                        <p class="text-gray-500 text-sm font-medium uppercase tracking-wider">Liters Delivered</p>
-                    </div>
-                </div>
-                <div class="text-center">
-                    <i class="fa-solid fa-location-dot text-3xl mb-2 text-rose-500"></i>
-                    <div class="text-gray-900">
-                        <h3 class="text-3xl font-bold text-gray-900"><span class="stat-counter" data-target="20">0</span>+</h3>
-                        <p class="text-gray-500 text-sm font-medium uppercase tracking-wider">Locations</p>
-                    </div>
+        <!-- Trusted Partners Marquee -->
+        <section aria-label="Trusted Hospitality Brands" class="py-10 sm:py-14 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-6 sm:mb-8">
+                <p class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-widest">
+                    Trusted by Kathmandu's Leading Hospitality Brands
+                </p>
+            </div>
+            <div class="marquee-mask overflow-hidden py-2">
+                <div id="trusted-marquee-track"
+                    class="marquee-track flex items-stretch gap-4 w-max animate-marquee-slide will-change-transform">
+                    <!-- Populated cleanly by js/main.js -->
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-
-    <!-- Trusted By -->
-    <section class="py-8 md:py-12 bg-gradient-to-b from-white via-secondary-50/50 to-white relative overflow-hidden">
-        <div class="absolute inset-0 pointer-events-none opacity-70">
-            <div class="absolute -top-12 left-[8%] h-36 w-36 rounded-full bg-emerald-200/40 blur-3xl"></div>
-            <div class="absolute top-1/2 right-[10%] h-40 w-40 rounded-full bg-amber-200/35 blur-3xl"></div>
-        </div>
-        <div class="container mx-auto px-4 md:px-6 text-center relative z-10">
-            <p class="text-xs sm:text-sm font-bold text-secondary-700 uppercase tracking-widest mb-3 md:mb-4">Trusted by
-                Kathmandu's Leading Hospitality Brands</p>
-            <div class="trusted-marquee" aria-label="Trusted partner logos sliding from right to left">
-                <div class="trusted-marquee-track">
-
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-amber-100 via-orange-50 to-rose-100 text-amber-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-amber-100 via-orange-50 to-rose-100 text-amber-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-amber-100 via-orange-50 to-rose-100 text-amber-800">
-                            <span class="trusted-partner-monogram">TD</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">The Dwarika's</strong>
-                            <span class="trusted-partner-location">Battisputali, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-rose-100 via-red-50 to-amber-100 text-rose-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-rose-100 via-red-50 to-amber-100 text-rose-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-rose-100 via-red-50 to-amber-100 text-rose-800">
-                            <span class="trusted-partner-monogram">YY</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hotel Yak & Yeti</strong>
-                            <span class="trusted-partner-location">Durbar Marg, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-fuchsia-100 via-pink-50 to-rose-100 text-fuchsia-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-fuchsia-100 via-pink-50 to-rose-100 text-fuchsia-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-fuchsia-100 via-pink-50 to-rose-100 text-fuchsia-800">
-                            <span class="trusted-partner-monogram">HS</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hotel Shanker</strong>
-                            <span class="trusted-partner-location">Lazimpat, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-orange-100 via-amber-50 to-yellow-100 text-orange-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-orange-100 via-amber-50 to-yellow-100 text-orange-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-orange-100 via-amber-50 to-yellow-100 text-orange-800">
-                            <span class="trusted-partner-monogram">SK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">The Soaltee Kathmandu</strong>
-                            <span class="trusted-partner-location">Tahachal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-slate-100 via-gray-50 to-zinc-100 text-slate-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-slate-100 via-gray-50 to-zinc-100 text-slate-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-slate-100 via-gray-50 to-zinc-100 text-slate-800">
-                            <span class="trusted-partner-monogram">KM</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Kathmandu Marriott Hotel</strong>
-                            <span class="trusted-partner-location">Naxal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-sky-100 via-cyan-50 to-blue-100 text-sky-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-sky-100 via-cyan-50 to-blue-100 text-sky-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-sky-100 via-cyan-50 to-blue-100 text-sky-800">
-                            <span class="trusted-partner-monogram">HR</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hyatt Regency Kathmandu</strong>
-                            <span class="trusted-partner-location">Boudha, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-indigo-100 via-blue-50 to-cyan-100 text-indigo-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-indigo-100 via-blue-50 to-cyan-100 text-indigo-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-indigo-100 via-blue-50 to-cyan-100 text-indigo-800">
-                            <span class="trusted-partner-monogram">RK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Radisson Hotel Kathmandu</strong>
-                            <span class="trusted-partner-location">Lazimpat, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-blue-100 via-sky-50 to-indigo-100 text-blue-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-blue-100 via-sky-50 to-indigo-100 text-blue-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-blue-100 via-sky-50 to-indigo-100 text-blue-800">
-                            <span class="trusted-partner-monogram">HK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hilton Kathmandu</strong>
-                            <span class="trusted-partner-location">Naxal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-red-100 via-orange-50 to-yellow-100 text-red-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-red-100 via-orange-50 to-yellow-100 text-red-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-red-100 via-orange-50 to-yellow-100 text-red-800">
-                            <span class="trusted-partner-monogram">BK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Restaurant</span>
-                            <strong class="trusted-partner-name">Burger King Nepal</strong>
-                            <span class="trusted-partner-location">Kathmandu Valley</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-emerald-100 via-lime-50 to-yellow-100 text-emerald-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-emerald-100 via-lime-50 to-yellow-100 text-emerald-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-emerald-100 via-lime-50 to-yellow-100 text-emerald-800">
-                            <span class="trusted-partner-monogram">JT</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Restaurant</span>
-                            <strong class="trusted-partner-name">Jimbu Thakali</strong>
-                            <span class="trusted-partner-location">Tangal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-teal-100 via-emerald-50 to-green-100 text-teal-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-teal-100 via-emerald-50 to-green-100 text-teal-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-teal-100 via-emerald-50 to-green-100 text-teal-800">
-                            <span class="trusted-partner-monogram">YC</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Restaurant</span>
-                            <strong class="trusted-partner-name">Yala Cafe</strong>
-                            <span class="trusted-partner-location">Thamel, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-amber-100 via-orange-50 to-rose-100 text-amber-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-amber-100 via-orange-50 to-rose-100 text-amber-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-amber-100 via-orange-50 to-rose-100 text-amber-800">
-                            <span class="trusted-partner-monogram">TD</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">The Dwarika's</strong>
-                            <span class="trusted-partner-location">Battisputali, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-rose-100 via-red-50 to-amber-100 text-rose-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-rose-100 via-red-50 to-amber-100 text-rose-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-rose-100 via-red-50 to-amber-100 text-rose-800">
-                            <span class="trusted-partner-monogram">YY</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hotel Yak & Yeti</strong>
-                            <span class="trusted-partner-location">Durbar Marg, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-fuchsia-100 via-pink-50 to-rose-100 text-fuchsia-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-fuchsia-100 via-pink-50 to-rose-100 text-fuchsia-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-fuchsia-100 via-pink-50 to-rose-100 text-fuchsia-800">
-                            <span class="trusted-partner-monogram">HS</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hotel Shanker</strong>
-                            <span class="trusted-partner-location">Lazimpat, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-orange-100 via-amber-50 to-yellow-100 text-orange-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-orange-100 via-amber-50 to-yellow-100 text-orange-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-orange-100 via-amber-50 to-yellow-100 text-orange-800">
-                            <span class="trusted-partner-monogram">SK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">The Soaltee Kathmandu</strong>
-                            <span class="trusted-partner-location">Tahachal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-slate-100 via-gray-50 to-zinc-100 text-slate-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-slate-100 via-gray-50 to-zinc-100 text-slate-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-slate-100 via-gray-50 to-zinc-100 text-slate-800">
-                            <span class="trusted-partner-monogram">KM</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Kathmandu Marriott Hotel</strong>
-                            <span class="trusted-partner-location">Naxal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-sky-100 via-cyan-50 to-blue-100 text-sky-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-sky-100 via-cyan-50 to-blue-100 text-sky-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-sky-100 via-cyan-50 to-blue-100 text-sky-800">
-                            <span class="trusted-partner-monogram">HR</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hyatt Regency Kathmandu</strong>
-                            <span class="trusted-partner-location">Boudha, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-indigo-100 via-blue-50 to-cyan-100 text-indigo-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-indigo-100 via-blue-50 to-cyan-100 text-indigo-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-indigo-100 via-blue-50 to-cyan-100 text-indigo-800">
-                            <span class="trusted-partner-monogram">RK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Radisson Hotel Kathmandu</strong>
-                            <span class="trusted-partner-location">Lazimpat, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-blue-100 via-sky-50 to-indigo-100 text-blue-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-blue-100 via-sky-50 to-indigo-100 text-blue-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-blue-100 via-sky-50 to-indigo-100 text-blue-800">
-                            <span class="trusted-partner-monogram">HK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Hotel</span>
-                            <strong class="trusted-partner-name">Hilton Kathmandu</strong>
-                            <span class="trusted-partner-location">Naxal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-red-100 via-orange-50 to-yellow-100 text-red-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-red-100 via-orange-50 to-yellow-100 text-red-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-red-100 via-orange-50 to-yellow-100 text-red-800">
-                            <span class="trusted-partner-monogram">BK</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Restaurant</span>
-                            <strong class="trusted-partner-name">Burger King Nepal</strong>
-                            <span class="trusted-partner-location">Kathmandu Valley</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-emerald-100 via-lime-50 to-yellow-100 text-emerald-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-emerald-100 via-lime-50 to-yellow-100 text-emerald-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-emerald-100 via-lime-50 to-yellow-100 text-emerald-800">
-                            <span class="trusted-partner-monogram">JT</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Restaurant</span>
-                            <strong class="trusted-partner-name">Jimbu Thakali</strong>
-                            <span class="trusted-partner-location">Tangal, Kathmandu</span>
-                        </div>
-                    </article>
-                    <article class="trusted-partner-card select-none">
-                        <div class="trusted-partner-card-tint bg-gradient-to-r from-teal-100 via-emerald-50 to-green-100 text-teal-800"
-                            aria-hidden="true"></div>
-                        <div class="trusted-partner-card-glow bg-gradient-to-br from-teal-100 via-emerald-50 to-green-100 text-teal-800"
-                            aria-hidden="true"></div>
-                        <div
-                            class="trusted-partner-logo-shell bg-gradient-to-br from-teal-100 via-emerald-50 to-green-100 text-teal-800">
-                            <span class="trusted-partner-monogram">YC</span>
-                        </div>
-                        <div class="trusted-partner-copy">
-                            <span class="trusted-partner-type">Restaurant</span>
-                            <strong class="trusted-partner-name">Yala Cafe</strong>
-                            <span class="trusted-partner-location">Thamel, Kathmandu</span>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="py-14 md:py-24 bg-slate-50 border-t border-gray-100 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
-            <div class="text-center mb-10 md:mb-16">
-                <span
-                    class="inline-flex items-center gap-1.5 bg-secondary-50 border border-secondary-200 text-secondary-600 px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-4">
-                    <i class="fa-solid fa-droplet text-[10px]"></i> What We Offer
-                </span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4">Our Premium Services</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-                <!-- Service 1 -->
-                <div
-                    class="glass-panel p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-blue-200 group hover:-translate-y-2 transition-all duration-300 bg-white">
-                    <div
-                        class="w-14 h-14 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-bottle-water"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Custom Branded Bottles</h4>
-                    <p class="text-gray-600 leading-relaxed">Personalized water bottles with your logo and branding for
-                        hotels, events, and corporate use.</p>
-                </div>
-                <!-- Service 2 -->
-                <div
-                    class="glass-panel p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-emerald-200 group hover:-translate-y-2 transition-all duration-300 bg-white">
-                    <div
-                        class="w-14 h-14 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-droplet"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Water Jar Supply</h4>
-                    <p class="text-gray-600 leading-relaxed">Regular delivery of premium water jars of various sizes for
-                        office, restaurant, and domestic needs.</p>
-                </div>
-                <!-- Service 3 -->
-                <div
-                    class="glass-panel p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-amber-200 group hover:-translate-y-2 transition-all duration-300 bg-white">
-                    <div
-                        class="w-14 h-14 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-600 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-truck-fast"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Express Delivery</h4>
-                    <p class="text-gray-600 leading-relaxed">Same-day delivery available with flexible scheduling to
-                        meet your commercial requirements.</p>
-                </div>
-                <!-- Service 4 -->
-                <div
-                    class="glass-panel p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-indigo-200 group hover:-translate-y-2 transition-all duration-300 bg-white">
-                    <div
-                        class="w-14 h-14 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-calendar-days"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Monthly Plans</h4>
-                    <p class="text-gray-600 leading-relaxed">Convenient monthly subscription packages with automatic
-                        delivery and special discounted rates.</p>
-                </div>
-                <!-- Service 5 -->
-                <div
-                    class="glass-panel p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-teal-200 group hover:-translate-y-2 transition-all duration-300 bg-white">
-                    <div
-                        class="w-14 h-14 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-teal-600 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-shield"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">Quality Guarantee</h4>
-                    <p class="text-gray-600 leading-relaxed">ISO-certified purification process ensuring the highest
-                        standards of water quality and safety.</p>
-                </div>
-                <!-- Service 6 -->
-                <div
-                    class="glass-panel p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-rose-200 group hover:-translate-y-2 transition-all duration-300 bg-white">
-                    <div
-                        class="w-14 h-14 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-rose-600 group-hover:text-white transition-colors">
-                        <i class="fa-solid fa-headset"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-gray-900 mb-3">24/7 Support</h4>
-                    <p class="text-gray-600 leading-relaxed">Round-the-clock customer service to handle orders, queries,
-                        and emergency delivery requests.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products Section -->
-    <section id="products" class="py-14 md:py-24 bg-blue-50/20 border-t border-gray-100 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 md:px-6">
-            <div class="text-center mb-10 md:mb-16">
-                <span
-                    class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-200 text-primary-600 px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-4">
-                    <i class="fa-solid fa-box text-[10px]"></i> Our Products
-                </span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4">Explore Our Range</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-                <!-- Product 1 -->
-                <div
-                    class="flex flex-col group border border-gray-100 hover:border-blue-300 rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all relative bg-white hover:-translate-y-1">
+        <!-- Services Section -->
+        <section id="services" class="py-16 sm:py-24 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
                     <span
-                        class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full">Most
-                        Popular</span>
-                    <div
-                        class="w-16 h-16 rounded-full bg-blue-50 text-blue-600 group-hover:bg-blue-500 group-hover:text-white transition-colors flex items-center justify-center text-3xl mx-auto mb-4 border border-blue-100">
-                        <i class="fa-solid fa-wine-bottle"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-center text-gray-900">Custom Branded Bottles</h4>
-                    <p class="text-center text-sm text-gray-500 mb-4">500 ml · 1 L</p>
-                    <p class="text-sm text-gray-600 text-center mb-6 flex-grow">Premium custom-labeled water bottles
-                        perfect for hotels, events, and corporate branding.</p>
-                    <div class="mt-auto">
-                        <div class="text-center mb-6">
-                            <span class="text-2xl font-extrabold text-gray-900">Rs. 960</span>
-                            <span class="text-sm text-gray-500 block">pack of 12</span>
-                        </div>
-                        <a href="#contact"
-                            class="block w-full text-center py-2.5 bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white rounded-lg font-semibold transition-colors">Order
-                            Now</a>
-                    </div>
-                </div>
-                <!-- Product 2 -->
-                <div
-                    class="flex flex-col group border border-gray-100 hover:border-emerald-300 rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all relative bg-white hover:-translate-y-1">
-                    <span
-                        class="absolute -top-3 left-1/2 -translate-x-1/2 bg-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">Best
-                        Value</span>
-                    <div
-                        class="w-16 h-16 rounded-full bg-emerald-50 text-emerald-600 group-hover:bg-emerald-500 group-hover:text-white transition-colors flex items-center justify-center text-3xl mx-auto mb-4 border border-emerald-100">
-                        <i class="fa-solid fa-jug-detergent"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-center text-gray-900">Water Jar 20 L</h4>
-                    <p class="text-center text-sm text-gray-500 mb-4">20 Litre Jar</p>
-                    <p class="text-sm text-gray-600 text-center mb-6 flex-grow">Large capacity purified water jars ideal
-                        for offices, restaurants, and residential use.</p>
-                    <div class="mt-auto">
-                        <div class="text-center mb-6">
-                            <span class="text-2xl font-extrabold text-gray-900">Rs. 600</span>
-                            <span class="text-sm text-gray-500 block">per jar</span>
-                        </div>
-                        <a href="#contact"
-                            class="block w-full text-center py-2.5 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-600 group-hover:text-white rounded-lg font-semibold transition-colors">Order
-                            Now</a>
-                    </div>
-                </div>
-                <!-- Product 3 -->
-                <div
-                    class="flex flex-col group border border-gray-100 hover:border-rose-300 rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all relative bg-white hover:-translate-y-1">
-                    <span
-                        class="absolute -top-3 left-1/2 -translate-x-1/2 bg-rose-500 text-white text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">Events</span>
-                    <div
-                        class="w-16 h-16 rounded-full bg-rose-50 text-rose-600 group-hover:bg-rose-500 group-hover:text-white transition-colors flex items-center justify-center text-3xl mx-auto mb-4 border border-rose-100">
-                        <i class="fa-solid fa-champagne-glasses"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-center text-gray-900">Event & Bulk Order</h4>
-                    <p class="text-center text-sm text-gray-500 mb-4">Bulk · Custom Label</p>
-                    <p class="text-sm text-gray-600 text-center mb-6 flex-grow">Branded water supply for weddings,
-                        family parties, corporate events, and social occasions.</p>
-                    <div class="mt-auto">
-                        <div class="text-center mb-6">
-                            <span class="text-2xl font-extrabold text-gray-900">Rs. 25k</span>
-                            <span class="text-sm text-gray-500 block">starting price</span>
-                        </div>
-                        <a href="#contact"
-                            class="block w-full text-center py-2.5 bg-rose-50 text-rose-700 group-hover:bg-rose-600 group-hover:text-white rounded-lg font-semibold transition-colors">Request
-                            Quote</a>
-                    </div>
-                </div>
-                <!-- Product 4 -->
-                <div
-                    class="flex flex-col group border border-gray-100 hover:border-violet-300 rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all relative bg-white hover:-translate-y-1">
-                    <span
-                        class="absolute -top-3 left-1/2 -translate-x-1/2 bg-violet-500 text-white text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">Corporate</span>
-                    <div
-                        class="w-16 h-16 rounded-full bg-violet-50 text-violet-600 group-hover:bg-violet-500 group-hover:text-white transition-colors flex items-center justify-center text-3xl mx-auto mb-4 border border-violet-100">
-                        <i class="fa-solid fa-building"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-center text-gray-900">Office & Corporate</h4>
-                    <p class="text-center text-sm text-gray-500 mb-4">Custom Volume</p>
-                    <p class="text-sm text-gray-600 text-center mb-6 flex-grow">Tailored water supply solutions for
-                        corporate offices, co-working spaces, and business parks.</p>
-                    <div class="mt-auto">
-                        <div class="text-center mb-6">
-                            <span class="text-2xl font-extrabold text-gray-900">Rs. 8k</span>
-                            <span class="text-sm text-gray-500 block">per month</span>
-                        </div>
-                        <a href="#contact"
-                            class="block w-full text-center py-2.5 bg-violet-50 text-violet-700 group-hover:bg-violet-600 group-hover:text-white rounded-lg font-semibold transition-colors">Get
-                            Plan</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Founder Section -->
-    <section id="founder" class="py-14 md:py-24 bg-white border-t border-gray-100 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-10 md:mb-16">
-                <span
-                    class="inline-flex items-center gap-1.5 bg-secondary-50 border border-secondary-200 text-secondary-600 px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-4">
-                    <i class="fa-solid fa-user-tie text-[10px]"></i> Leadership
-                </span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4">Meet Our Founder</h2>
-            </div>
-
-            <div
-                class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16 glass-panel rounded-3xl p-8 lg:p-12 border border-gray-100 shadow-lg shadow-secondary-100/50 relative overflow-hidden">
-                <div class="w-full lg:w-5/12 flex flex-col items-center">
-                    <div class="relative group mb-6">
-                        <div
-                            class="absolute inset-0 bg-gradient-to-tr from-secondary-400 to-primary-400 rounded-3xl blur opacity-30 group-hover:opacity-50 transition duration-500">
-                        </div>
-                        <img src="assets/admin.png" alt="Abinash Tiwari"
-                            class="relative rounded-3xl shadow-xl w-full max-w-[300px] object-cover aspect-[4/5] z-10 border border-white/50">
-                    </div>
-                    <!-- Social Media under photo -->
-                    <div class="flex gap-4 justify-center">
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center text-pink-600 hover:bg-gradient-to-tr hover:from-pink-500 hover:to-orange-400 hover:text-white transition-all shadow-sm">
-                            <i class="fa-brands fa-instagram text-lg"></i>
-                        </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center text-[#1877F2] hover:bg-[#1877F2] hover:text-white transition-all shadow-sm">
-                            <i class="fa-brands fa-facebook-f text-lg"></i>
-                        </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center text-black hover:bg-black hover:text-white transition-all shadow-sm">
-                            <i class="fa-brands fa-tiktok text-lg"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="w-full lg:w-7/12 text-center lg:text-left">
-                    <h3 class="text-3xl lg:text-4xl font-extrabold text-gray-900 mb-2">Abinash Tiwari</h3>
-                    <div class="mb-6 inline-block">
-                        <span
-                            class="bg-gradient-to-r from-secondary-500 to-primary-500 text-white font-bold tracking-wider uppercase text-xs px-4 py-1.5 rounded-full shadow-md">Founder
-                            & Managing Director</span>
-                    </div>
-                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
-                        With a deep commitment to health and community well-being, Abinash founded Baundeshwor Udhyog to
-                        address the critical need for safe, pure, and accessible drinking water. His visionary
-                        leadership has transformed Baundeshwor into a trusted partner for hundreds of hotels,
-                        restaurants, and corporate houses across the valley.
-                    </p>
-                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
-                        Under his guidance, the company has achieved ISO 9001 certification and pioneered eco-friendly
-                        packaging solutions, ensuring that every drop delivered not only quenches thirst but also
-                        protects our environment.
-                    </p>
-
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                        <a href="mailto:abinashtiwari543@gmail.com"
-                            class="group flex items-center gap-3 bg-gray-50 hover:bg-blue-50 px-5 py-3 rounded-xl border border-gray-100 hover:border-blue-200 transition-colors">
-                            <div
-                                class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors shadow-sm">
-                                <i class="fa-solid fa-envelope"></i>
-                            </div>
-                            <div class="text-left">
-                                <p
-                                    class="text-xs text-gray-500 font-medium uppercase group-hover:text-blue-500 transition-colors">
-                                    Email</p>
-                                <span
-                                    class="text-gray-900 font-semibold text-sm group-hover:text-blue-700 transition-colors">abinashtiwari543@gmail.com</span>
-                            </div>
-                        </a>
-                        <a href="tel:+9779851000000"
-                            class="group flex items-center gap-3 bg-gray-50 hover:bg-emerald-50 px-5 py-3 rounded-xl border border-gray-100 hover:border-emerald-200 transition-colors">
-                            <div
-                                class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors shadow-sm">
-                                <i class="fa-solid fa-phone"></i>
-                            </div>
-                            <div class="text-left">
-                                <p
-                                    class="text-xs text-gray-500 font-medium uppercase group-hover:text-emerald-500 transition-colors">
-                                    Phone</p>
-                                <span
-                                    class="text-gray-900 font-semibold text-sm group-hover:text-emerald-700 transition-colors">+977
-                                    9851000000</span>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-14 md:py-24 bg-slate-50 border-t border-gray-100 relative overflow-hidden">
-        <div class="absolute inset-0 opacity-40 pointer-events-none">
-            <div class="absolute -top-[10%] -left-[5%] w-72 h-72 rounded-full bg-secondary-200 blur-3xl"></div>
-            <div class="absolute bottom-[10%] -right-[5%] w-72 h-72 rounded-full bg-primary-200 blur-3xl"></div>
-        </div>
-        <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
-            <div class="text-center mb-10 md:mb-16">
-                <span
-                    class="inline-flex items-center gap-1.5 bg-secondary-50 border border-secondary-200 text-secondary-600 px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-4">
-                    <i class="fa-solid fa-star text-[10px]"></i> Client Stories
-                </span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-4">What Our Clients Say</h2>
-            </div>
-
-            <div class="relative group px-0 md:px-12">
-                <div class="relative w-full overflow-hidden cursor-grab active:cursor-grabbing pb-4" id="testimonial-container">
-                    <div class="flex transition-transform duration-700 ease-in-out w-full select-none"
-                        id="testimonial-slider">
-                    <!-- Testimonial 1 -->
-                    <div class="w-full flex-shrink-0 px-2 sm:px-4 md:w-1/2 lg:w-1/3 testimonial-slide">
-                        <div
-                            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border-2 border-gray-100 hover:border-secondary-300 flex flex-col h-full hover:-translate-y-2 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
-                            <!-- Decorative quote mark -->
-                            <i class="fa-solid fa-quote-right absolute -bottom-2 -right-2 text-7xl text-gray-50 opacity-50 group-hover:text-secondary-50 transition-colors pointer-events-none"></i>
-                            <div>
-                                <div class="flex text-yellow-400 mb-4 text-sm">
-                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i>
-                                </div>
-                                <p class="text-gray-600 leading-relaxed mb-6 italic">"बाउन्देश्वरको पानी र ब्रान्डेड
-                                    बोतलहरूले हाम्रो होटलको ग्राहक अनुभव निकै उत्कृष्ट बनाएको छ। गुणस्तर एकदम राम्रो छ र
-                                    समयमै डेलिभरी हुन्छ।"</p>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-lg">
-                                    RS</div>
-                                <div>
-                                    <h4 class="text-gray-900 font-bold text-sm">Rajesh Shrestha</h4>
-                                    <p class="text-gray-500 text-xs">GM, Summit Hotel, Lalitpur</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Testimonial 2 -->
-                    <div class="w-full flex-shrink-0 px-2 sm:px-4 md:w-1/2 lg:w-1/3 testimonial-slide">
-                        <div
-                            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border-2 border-gray-100 hover:border-secondary-300 flex flex-col h-full hover:-translate-y-2 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
-                            <!-- Decorative quote mark -->
-                            <i class="fa-solid fa-quote-right absolute -bottom-2 -right-2 text-7xl text-gray-50 opacity-50 group-hover:text-secondary-50 transition-colors pointer-events-none"></i>
-                            <div>
-                                <div class="flex text-yellow-400 mb-4 text-sm">
-                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i>
-                                </div>
-                                <p class="text-gray-600 leading-relaxed mb-6 italic">"हामीले हाम्रो रेस्टुरेन्टका लागि
-                                    बाउन्देश्वरको जार सेवा प्रयोग गर्न थालेको दुई वर्ष भयो। सेवा एकदम भरपर्दो छ र
-                                    कर्मचारीहरू सहयोगी छन्।"</p>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-violet-100 text-violet-600 flex items-center justify-center font-bold text-lg">
-                                    SA</div>
-                                <div>
-                                    <h4 class="text-gray-900 font-bold text-sm">Sita Devi Adhikari</h4>
-                                    <p class="text-gray-500 text-xs">Owner, Thakali Kitchen</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Testimonial 3 -->
-                    <div class="w-full flex-shrink-0 px-2 sm:px-4 md:w-1/2 lg:w-1/3 testimonial-slide">
-                        <div
-                            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border-2 border-gray-100 hover:border-secondary-300 flex flex-col h-full hover:-translate-y-2 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
-                            <!-- Decorative quote mark -->
-                            <i class="fa-solid fa-quote-right absolute -bottom-2 -right-2 text-7xl text-gray-50 opacity-50 group-hover:text-secondary-50 transition-colors pointer-events-none"></i>
-                            <div>
-                                <div class="flex text-yellow-400 mb-4 text-sm">
-                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star-half-stroke"></i>
-                                </div>
-                                <p class="text-gray-600 leading-relaxed mb-6 italic">"हाम्रो कर्पोरेट अफिसका लागि
-                                    बाउन्देश्वरको मासिक डेलिभरी योजना निकै सजिलो छ। पानीको गुणस्तरमा कहिल्यै सम्झौता
-                                    गर्नु पर्दैन।"</p>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold text-lg">
-                                    DK</div>
-                                <div>
-                                    <h4 class="text-gray-900 font-bold text-sm">Deepa Karki</h4>
-                                    <p class="text-gray-500 text-xs">HR Manager, TechNest Nepal</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Testimonial 4 -->
-                    <div class="w-full flex-shrink-0 px-2 sm:px-4 md:w-1/2 lg:w-1/3 testimonial-slide">
-                        <div
-                            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border-2 border-gray-100 hover:border-secondary-300 flex flex-col h-full hover:-translate-y-2 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
-                            <!-- Decorative quote mark -->
-                            <i class="fa-solid fa-quote-right absolute -bottom-2 -right-2 text-7xl text-gray-50 opacity-50 group-hover:text-secondary-50 transition-colors pointer-events-none"></i>
-                            <div>
-                                <div class="flex text-yellow-400 mb-4 text-sm">
-                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i>
-                                </div>
-                                <p class="text-gray-600 leading-relaxed mb-6 italic">"विवाह भोजको लागि हामीले
-                                    बाउन्देश्वरबाट पानी मगाएका थियौं। समयमै डेलिभरी र उत्कृष्ट सेवाको लागि धेरै धेरै
-                                    धन्यवाद।"</p>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center font-bold text-lg">
-                                    RP</div>
-                                <div>
-                                    <h4 class="text-gray-900 font-bold text-sm">Ramesh Pandey</h4>
-                                    <p class="text-gray-500 text-xs">Event Organizer</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Testimonial 5 -->
-                    <div class="w-full flex-shrink-0 px-2 sm:px-4 md:w-1/2 lg:w-1/3 testimonial-slide">
-                        <div
-                            class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border-2 border-gray-100 hover:border-secondary-300 flex flex-col h-full hover:-translate-y-2 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
-                            <!-- Decorative quote mark -->
-                            <i class="fa-solid fa-quote-right absolute -bottom-2 -right-2 text-7xl text-gray-50 opacity-50 group-hover:text-secondary-50 transition-colors pointer-events-none"></i>
-                            <div>
-                                <div class="flex text-yellow-400 mb-4 text-sm">
-                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                        class="fa-solid fa-star"></i>
-                                </div>
-                                <p class="text-gray-600 leading-relaxed mb-6 italic">"The custom branded bottles we
-                                    ordered for our corporate seminar were a huge hit. Highly recommend Baundeshwor!"
-                                </p>
-                            </div>
-                            <div class="flex items-center gap-4 mt-auto">
-                                <div
-                                    class="w-12 h-12 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center font-bold text-lg">
-                                    ST</div>
-                                <div>
-                                    <h4 class="text-gray-900 font-bold text-sm">Sunil Tamang</h4>
-                                    <p class="text-gray-500 text-xs">CEO, Global Solutions</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Navigation buttons -->
-                <button id="prev-testimonial" aria-label="Previous testimonial" class="absolute left-2 md:left-0 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white border border-gray-200 text-gray-800 rounded-full shadow-lg flex items-center justify-center hover:bg-secondary-500 hover:text-white hover:border-secondary-500 transition-all z-10 focus:outline-none">
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-                <button id="next-testimonial" aria-label="Next testimonial" class="absolute right-2 md:right-0 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white border border-gray-200 text-gray-800 rounded-full shadow-lg flex items-center justify-center hover:bg-secondary-500 hover:text-white hover:border-secondary-500 transition-all z-10 focus:outline-none">
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-            </div>
-
-            <div class="flex justify-center gap-3 mt-6 md:mt-10" id="testimonial-dots">
-                <!-- Dots generated by JS -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="py-12 md:py-24 bg-blue-50/20 border-t border-gray-100 relative" id="contact">
-        <div class="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-16 relative z-10">
-            <!-- Contact Info -->
-            <div
-                class="md:col-span-2 bg-white p-6 sm:p-8 rounded-2xl shadow-lg shadow-secondary-100/30 border border-gray-100 flex flex-col justify-between">
-                <div>
-                    <span
-                        class="inline-flex items-center gap-1.5 bg-secondary-50 border border-secondary-200 text-secondary-600 px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-4">
-                        <i class="fa-solid fa-envelope text-[10px]"></i> सम्पर्क गर्नुहोस्
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50/90 border border-brand-200/70 text-brand-700 text-xs font-bold uppercase tracking-widest mb-4">
+                        <i class="fa-solid fa-droplet text-[11px]" aria-hidden="true"></i>
+                        What We Offer
                     </span>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 md:mb-6">Contact Us</h2>
-                    <p class="text-base text-gray-600 mb-6 md:mb-8 leading-relaxed">Have questions or ready to place an
-                        order? Reach out to our team and we'll respond within 24 hours.</p>
-
-                    <div class="space-y-4 sm:space-y-6 mb-8">
-                        <div class="flex items-start gap-4 group hover:-translate-y-1 transition-transform duration-300">
-                            <div
-                                class="w-10 h-10 md:w-12 md:h-12 shrink-0 rounded-full flex items-center justify-center text-lg md:text-xl border shadow-sm transition-all bg-blue-50 text-blue-600 border-blue-100/60 group-hover:bg-blue-600 group-hover:text-white group-hover:shadow-blue-500/30">
-                                <i class="fa-solid fa-location-dot"></i>
-                            </div>
-                            <div>
-                                <strong class="block text-gray-900 font-bold mb-0.5 md:mb-1 text-sm sm:text-base group-hover:text-blue-600 transition-colors">Office
-                                    Address</strong>
-                                <span class="text-gray-600 text-sm sm:text-base">123 Water Lane, Industrial Area, City
-                                    44600</span>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4 group hover:-translate-y-1 transition-transform duration-300">
-                            <div
-                                class="w-10 h-10 md:w-12 md:h-12 shrink-0 rounded-full flex items-center justify-center text-lg md:text-xl border shadow-sm transition-all bg-emerald-50 text-emerald-600 border-emerald-100/60 group-hover:bg-emerald-600 group-hover:text-white group-hover:shadow-emerald-500/30">
-                                <i class="fa-solid fa-phone"></i>
-                            </div>
-                            <div>
-                                <strong
-                                    class="block text-gray-900 font-bold mb-0.5 md:mb-1 text-sm sm:text-base group-hover:text-emerald-600 transition-colors">Phone</strong>
-                                <span class="text-gray-600 text-sm sm:text-base">+977 9860123456</span>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4 group hover:-translate-y-1 transition-transform duration-300">
-                            <div
-                                class="w-10 h-10 md:w-12 md:h-12 shrink-0 rounded-full flex items-center justify-center text-lg md:text-xl border shadow-sm transition-all bg-rose-50 text-rose-600 border-rose-100/60 group-hover:bg-rose-600 group-hover:text-white group-hover:shadow-rose-500/30">
-                                <i class="fa-solid fa-envelope"></i>
-                            </div>
-                            <div>
-                                <strong
-                                    class="block text-gray-900 font-bold mb-0.5 md:mb-1 text-sm sm:text-base group-hover:text-rose-600 transition-colors">Email</strong>
-                                <span class="text-gray-600 text-sm sm:text-base">hello@baundeshwor.com</span>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4 group hover:-translate-y-1 transition-transform duration-300">
-                            <div
-                                class="w-10 h-10 md:w-12 md:h-12 shrink-0 rounded-full flex items-center justify-center text-lg md:text-xl border shadow-sm transition-all bg-violet-50 text-violet-600 border-violet-100/60 group-hover:bg-violet-600 group-hover:text-white group-hover:shadow-violet-500/30">
-                                <i class="fa-solid fa-clock"></i>
-                            </div>
-                            <div>
-                                <strong
-                                    class="block text-gray-900 font-bold mb-0.5 md:mb-1 text-sm sm:text-base group-hover:text-violet-600 transition-colors">Working
-                                    Hours</strong>
-                                <span class="text-gray-600 text-sm sm:text-base">Mon - Sat: 7 AM - 9 PM</span>
-                            </div>
-                        </div>
-                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+                        Our Premium Services
+                    </h2>
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                        Reliable hydration solutions engineered for hospitality, corporate offices, and memorable events.
+                    </p>
                 </div>
-                <div class="flex justify-center md:justify-start gap-4 pt-4 border-t border-gray-100">
-                    <a href="#"
-                        class="w-10 h-10 rounded-full bg-gray-50 border border-gray-200 text-[#1877F2] flex items-center justify-center hover:bg-[#1877F2] hover:text-white hover:border-[#1877F2] shadow-sm transition-all"><i
-                            class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#"
-                        class="w-10 h-10 rounded-full bg-gray-50 border border-gray-200 text-[#E1306C] flex items-center justify-center hover:bg-gradient-to-tr hover:from-pink-500 hover:to-orange-400 hover:text-white hover:border-transparent shadow-sm transition-all"><i
-                            class="fa-brands fa-instagram"></i></a>
-                    <a href="#"
-                        class="w-10 h-10 rounded-full bg-gray-50 border border-gray-200 text-[#25D366] flex items-center justify-center hover:bg-[#25D366] hover:text-white hover:border-[#25D366] shadow-sm transition-all"><i
-                            class="fa-brands fa-whatsapp"></i></a>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-7">
+                    <!-- Service 1 -->
+                    <article
+                        class="group rounded-3xl bg-white/70 backdrop-blur-xl border border-white/80 shadow-glass-sm hover:shadow-glass hover:bg-white/90 hover:-translate-y-1 transition-all duration-300 p-7 sm:p-8 flex flex-col">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-brand-50 border border-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white group-hover:border-brand-600 group-hover:shadow-btn-brand transition-all duration-300">
+                            <i class="fa-solid fa-bottle-water" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2.5 tracking-tight">Custom Branded Bottles</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            Personalized water bottles with your logo and branding for hotels, events, and corporate use.
+                        </p>
+                    </article>
+
+                    <!-- Service 2 -->
+                    <article
+                        class="group rounded-3xl bg-white/70 backdrop-blur-xl border border-white/80 shadow-glass-sm hover:shadow-glass hover:bg-white/90 hover:-translate-y-1 transition-all duration-300 p-7 sm:p-8 flex flex-col">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-purity-50 border border-purity-100 text-purity-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-purity-600 group-hover:text-white group-hover:border-purity-600 transition-all duration-300">
+                            <i class="fa-solid fa-droplet" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2.5 tracking-tight">Water Jar Supply</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            Regular delivery of premium water jars of various sizes for office, restaurant, and domestic needs.
+                        </p>
+                    </article>
+
+                    <!-- Service 3 -->
+                    <article
+                        class="group rounded-3xl bg-white/70 backdrop-blur-xl border border-white/80 shadow-glass-sm hover:shadow-glass hover:bg-white/90 hover:-translate-y-1 transition-all duration-300 p-7 sm:p-8 flex flex-col">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-amber-50 border border-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white group-hover:border-amber-500 transition-all duration-300">
+                            <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2.5 tracking-tight">Express Delivery</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            Same-day delivery available with flexible scheduling to meet your commercial requirements.
+                        </p>
+                    </article>
+
+                    <!-- Service 4 -->
+                    <article
+                        class="group rounded-3xl bg-white/70 backdrop-blur-xl border border-white/80 shadow-glass-sm hover:shadow-glass hover:bg-white/90 hover:-translate-y-1 transition-all duration-300 p-7 sm:p-8 flex flex-col">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-indigo-600 group-hover:text-white group-hover:border-indigo-600 transition-all duration-300">
+                            <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2.5 tracking-tight">Monthly Plans</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            Convenient monthly subscription packages with automatic delivery and special discounted rates.
+                        </p>
+                    </article>
+
+                    <!-- Service 5 -->
+                    <article
+                        class="group rounded-3xl bg-white/70 backdrop-blur-xl border border-white/80 shadow-glass-sm hover:shadow-glass hover:bg-white/90 hover:-translate-y-1 transition-all duration-300 p-7 sm:p-8 flex flex-col">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-teal-50 border border-teal-100 text-teal-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-teal-600 group-hover:text-white group-hover:border-teal-600 transition-all duration-300">
+                            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2.5 tracking-tight">Quality Guarantee</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            ISO-certified purification process ensuring the highest standards of water quality and safety.
+                        </p>
+                    </article>
+
+                    <!-- Service 6 -->
+                    <article
+                        class="group rounded-3xl bg-white/70 backdrop-blur-xl border border-white/80 shadow-glass-sm hover:shadow-glass hover:bg-white/90 hover:-translate-y-1 transition-all duration-300 p-7 sm:p-8 flex flex-col">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-rose-50 border border-rose-100 text-rose-500 flex items-center justify-center text-2xl mb-6 group-hover:bg-rose-500 group-hover:text-white group-hover:border-rose-500 transition-all duration-300">
+                            <i class="fa-solid fa-headset" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2.5 tracking-tight">24/7 Support</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            Round-the-clock customer service to handle orders, queries, and emergency delivery requests.
+                        </p>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <!-- Contact Form -->
-            <div class="md:col-span-3">
+        <!-- Products Section -->
+        <section id="products" class="py-16 sm:py-24 relative overflow-hidden bg-gradient-to-b from-white/50 via-brand-50/40 to-white/50 border-y border-white/80">
+            <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+                <div class="absolute top-1/4 left-0 w-72 h-72 rounded-full bg-brand-200/30 blur-3xl"></div>
+                <div class="absolute bottom-10 right-0 w-80 h-80 rounded-full bg-purity-200/25 blur-3xl"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+                    <span
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purity-50/90 border border-purity-200/70 text-purity-700 text-xs font-bold uppercase tracking-widest mb-4">
+                        <i class="fa-solid fa-box-open text-[11px]" aria-hidden="true"></i>
+                        Our Products
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+                        Explore Our Range
+                    </h2>
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                        Transparent pricing designed for daily hydration, bespoke hospitality branding, and large gatherings.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+                    <!-- Product 1 -->
+                    <article
+                        class="group relative flex flex-col rounded-3xl bg-white/80 backdrop-blur-xl border border-brand-200/80 shadow-glass hover:shadow-glass-lg hover:-translate-y-1.5 transition-all duration-300 p-6 sm:p-7 pt-9">
+                        <span
+                            class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-gradient-to-r from-brand-500 to-brand-600 text-white text-xs font-bold tracking-wide whitespace-nowrap shadow-btn-brand">
+                            Most Popular
+                        </span>
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-brand-50 border border-brand-100 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center text-3xl mx-auto mb-5 transition-colors duration-300">
+                            <i class="fa-solid fa-wine-bottle" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-center text-slate-900 tracking-tight">Custom Branded Bottles</h3>
+                        <p class="text-center text-xs font-semibold uppercase tracking-wider text-brand-600 mt-1 mb-4">500 ml &middot; 1 L</p>
+                        <p class="text-sm text-slate-600 text-center leading-relaxed mb-6 flex-grow">
+                            Premium custom-labeled water bottles perfect for hotels, events, and corporate branding.
+                        </p>
+                        <div class="mt-auto pt-5 border-t border-slate-100">
+                            <div class="text-center mb-5">
+                                <span class="text-3xl font-extrabold text-slate-900 tracking-tight">Rs. 960</span>
+                                <span class="text-xs font-medium text-slate-500 block mt-0.5">pack of 12</span>
+                            </div>
+                            <a href="#contact" data-service-select="CUSTOM_BRANDING"
+                                class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white text-sm font-semibold shadow-btn-brand transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                                <span>Order Now</span>
+                                <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article
+                        class="group relative flex flex-col rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass-lg hover:border-purity-200/80 hover:-translate-y-1.5 transition-all duration-300 p-6 sm:p-7 pt-9">
+                        <span
+                            class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-purity-600 text-white text-xs font-bold tracking-wide whitespace-nowrap shadow-sm">
+                            Best Value
+                        </span>
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-purity-50 border border-purity-100 text-purity-600 group-hover:bg-purity-600 group-hover:text-white flex items-center justify-center text-3xl mx-auto mb-5 transition-colors duration-300">
+                            <i class="fa-solid fa-jug-detergent" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-center text-slate-900 tracking-tight">Water Jar 20 L</h3>
+                        <p class="text-center text-xs font-semibold uppercase tracking-wider text-purity-600 mt-1 mb-4">20 Litre Jar</p>
+                        <p class="text-sm text-slate-600 text-center leading-relaxed mb-6 flex-grow">
+                            Large capacity purified water jars ideal for offices, restaurants, and residential use.
+                        </p>
+                        <div class="mt-auto pt-5 border-t border-slate-100">
+                            <div class="text-center mb-5">
+                                <span class="text-3xl font-extrabold text-slate-900 tracking-tight">Rs. 600</span>
+                                <span class="text-xs font-medium text-slate-500 block mt-0.5">per jar</span>
+                            </div>
+                            <a href="#contact" data-service-select="JAR_SERVICE"
+                                class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-purity-50 hover:bg-purity-600 text-purity-700 hover:text-white border border-purity-200/70 hover:border-purity-600 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-purity-500">
+                                <span>Order Now</span>
+                                <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Product 3 -->
+                    <article
+                        class="group relative flex flex-col rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass-lg hover:border-rose-200/80 hover:-translate-y-1.5 transition-all duration-300 p-6 sm:p-7 pt-9">
+                        <span
+                            class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-rose-500 text-white text-xs font-bold tracking-wide whitespace-nowrap shadow-sm">
+                            Events
+                        </span>
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-rose-50 border border-rose-100 text-rose-500 group-hover:bg-rose-500 group-hover:text-white flex items-center justify-center text-3xl mx-auto mb-5 transition-colors duration-300">
+                            <i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-center text-slate-900 tracking-tight">Event &amp; Bulk Order</h3>
+                        <p class="text-center text-xs font-semibold uppercase tracking-wider text-rose-500 mt-1 mb-4">Bulk &middot; Custom Label</p>
+                        <p class="text-sm text-slate-600 text-center leading-relaxed mb-6 flex-grow">
+                            Branded water supply for weddings, family parties, corporate events, and social occasions.
+                        </p>
+                        <div class="mt-auto pt-5 border-t border-slate-100">
+                            <div class="text-center mb-5">
+                                <span class="text-3xl font-extrabold text-slate-900 tracking-tight">Rs. 25k</span>
+                                <span class="text-xs font-medium text-slate-500 block mt-0.5">starting price</span>
+                            </div>
+                            <a href="#contact" data-service-select="EVENT_PACKAGES"
+                                class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-rose-50 hover:bg-rose-500 text-rose-600 hover:text-white border border-rose-200/70 hover:border-rose-500 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-500">
+                                <span>Request Quote</span>
+                                <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Product 4 -->
+                    <article
+                        class="group relative flex flex-col rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass-lg hover:border-violet-200/80 hover:-translate-y-1.5 transition-all duration-300 p-6 sm:p-7 pt-9">
+                        <span
+                            class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-violet-600 text-white text-xs font-bold tracking-wide whitespace-nowrap shadow-sm">
+                            Corporate
+                        </span>
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-violet-50 border border-violet-100 text-violet-600 group-hover:bg-violet-600 group-hover:text-white flex items-center justify-center text-3xl mx-auto mb-5 transition-colors duration-300">
+                            <i class="fa-solid fa-building" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-center text-slate-900 tracking-tight">Office &amp; Corporate</h3>
+                        <p class="text-center text-xs font-semibold uppercase tracking-wider text-violet-600 mt-1 mb-4">Custom Volume</p>
+                        <p class="text-sm text-slate-600 text-center leading-relaxed mb-6 flex-grow">
+                            Tailored water supply solutions for corporate offices, co-working spaces, and business parks.
+                        </p>
+                        <div class="mt-auto pt-5 border-t border-slate-100">
+                            <div class="text-center mb-5">
+                                <span class="text-3xl font-extrabold text-slate-900 tracking-tight">Rs. 8k</span>
+                                <span class="text-xs font-medium text-slate-500 block mt-0.5">per month</span>
+                            </div>
+                            <a href="#contact" data-service-select="MONTHLY_DELIVERY"
+                                class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-violet-50 hover:bg-violet-600 text-violet-700 hover:text-white border border-violet-200/70 hover:border-violet-600 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500">
+                                <span>Get Plan</span>
+                                <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder Section -->
+        <section id="founder" class="py-16 sm:py-24 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+                    <span
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50/90 border border-brand-200/70 text-brand-700 text-xs font-bold uppercase tracking-widest mb-4">
+                        <i class="fa-solid fa-user-tie text-[11px]" aria-hidden="true"></i>
+                        Leadership
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
+                        Meet Our Founder
+                    </h2>
+                </div>
+
                 <div
-                    class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg shadow-secondary-100/30 border border-gray-100 relative overflow-hidden">
+                    class="rounded-4xl bg-white/70 backdrop-blur-2xl border border-white/85 shadow-glass-lg p-6 sm:p-10 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+                    <!-- Founder Portrait -->
+                    <div class="lg:col-span-5 flex flex-col items-center">
+                        <div class="relative group w-full max-w-[300px]">
+                            <div
+                                class="absolute -inset-2 bg-gradient-to-tr from-brand-400/40 via-brand-200/30 to-purity-400/40 rounded-[2rem] blur-lg opacity-70 group-hover:opacity-100 transition-opacity duration-500"
+                                aria-hidden="true"></div>
+                            <img src="assets/admin.png" alt="Abinash Tiwari, Founder and Managing Director of Baundeshwor"
+                                class="relative z-10 w-full aspect-[4/5] object-cover rounded-3xl border-2 border-white/90 shadow-xl">
+                        </div>
+
+                        <div class="flex items-center gap-3 mt-6">
+                            <a href="#" aria-label="Instagram"
+                                class="w-10 h-10 rounded-xl bg-white/85 border border-slate-200/80 flex items-center justify-center text-pink-600 hover:bg-gradient-to-tr hover:from-pink-500 hover:to-amber-400 hover:text-white hover:border-transparent shadow-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                                <i class="fa-brands fa-instagram text-base" aria-hidden="true"></i>
+                            </a>
+                            <a href="#" aria-label="Facebook"
+                                class="w-10 h-10 rounded-xl bg-white/85 border border-slate-200/80 flex items-center justify-center text-blue-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 shadow-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                                <i class="fa-brands fa-facebook-f text-base" aria-hidden="true"></i>
+                            </a>
+                            <a href="#" aria-label="TikTok"
+                                class="w-10 h-10 rounded-xl bg-white/85 border border-slate-200/80 flex items-center justify-center text-slate-900 hover:bg-slate-900 hover:text-white hover:border-slate-900 shadow-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                                <i class="fa-brands fa-tiktok text-base" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Founder Bio -->
+                    <div class="lg:col-span-7 text-center lg:text-left">
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-brand-600 to-purity-600 text-white text-xs font-bold uppercase tracking-wider shadow-sm mb-4">
+                            Founder &amp; Managing Director
+                        </span>
+                        <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-5">
+                            Abinash Tiwari
+                        </h3>
+
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-5">
+                            With a deep commitment to health and community well-being, Abinash founded Baundeshwor Udhyog to
+                            address the critical need for safe, pure, and accessible drinking water. His visionary
+                            leadership has transformed Baundeshwor into a trusted partner for hundreds of hotels,
+                            restaurants, and corporate houses across the valley.
+                        </p>
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8">
+                            Under his guidance, the company has achieved ISO 9001 certification and pioneered eco-friendly
+                            packaging solutions, ensuring that every drop delivered not only quenches thirst but also
+                            protects our environment.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <a href="mailto:abinashtiwari543@gmail.com"
+                                class="group flex items-center gap-3.5 p-4 rounded-2xl bg-white/80 hover:bg-white border border-white/90 hover:border-brand-200 shadow-glass-sm hover:shadow-glass transition-all duration-200 text-left">
+                                <span
+                                    class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                </span>
+                                <span class="min-w-0">
+                                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500">Email</span>
+                                    <span class="block text-sm font-semibold text-slate-900 truncate">abinashtiwari543@gmail.com</span>
+                                </span>
+                            </a>
+
+                            <a href="tel:+9779851000000"
+                                class="group flex items-center gap-3.5 p-4 rounded-2xl bg-white/80 hover:bg-white border border-white/90 hover:border-purity-200 shadow-glass-sm hover:shadow-glass transition-all duration-200 text-left">
+                                <span
+                                    class="w-11 h-11 rounded-xl bg-purity-50 text-purity-600 group-hover:bg-purity-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                </span>
+                                <span class="min-w-0">
+                                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500">Phone</span>
+                                    <span class="block text-sm font-semibold text-slate-900">+977 9851000000</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-16 sm:py-24 relative overflow-hidden bg-gradient-to-b from-white/50 via-brand-50/35 to-canvas border-t border-white/80">
+            <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+                <div class="absolute -top-10 -left-16 w-80 h-80 rounded-full bg-brand-200/30 blur-3xl"></div>
+                <div class="absolute bottom-0 -right-16 w-80 h-80 rounded-full bg-purity-200/30 blur-3xl"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+                    <span
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50/90 border border-amber-200/70 text-amber-700 text-xs font-bold uppercase tracking-widest mb-4">
+                        <i class="fa-solid fa-star text-[11px]" aria-hidden="true"></i>
+                        Client Stories
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+                        What Our Clients Say
+                    </h2>
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                        Hear from hotels, restaurants, event organizers, and offices we serve every day.
+                    </p>
+                </div>
+
+                <div class="relative lg:px-14">
+                    <!-- Slider Viewport -->
+                    <div id="testimonial-container" class="w-full overflow-hidden cursor-grab active:cursor-grabbing py-2">
+                        <div id="testimonial-slider" class="flex transition-transform duration-500 ease-out select-none">
+
+                            <!-- Testimonial 1 -->
+                            <div class="testimonial-slide w-full md:w-1/2 lg:w-1/3 shrink-0 px-2.5 sm:px-3">
+                                <article
+                                    class="h-full rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass p-6 sm:p-7 flex flex-col relative overflow-hidden transition-all duration-300">
+                                    <i class="fa-solid fa-quote-right absolute -bottom-3 -right-2 text-7xl text-brand-100/60 pointer-events-none" aria-hidden="true"></i>
+                                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="5 out of 5 stars">
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 flex-grow relative z-10">
+                                        &ldquo;बाउन्देश्वरको पानी र ब्रान्डेड बोतलहरूले हाम्रो होटलको ग्राहक अनुभव निकै उत्कृष्ट बनाएको छ। गुणस्तर एकदम राम्रो छ र समयमै डेलिभरी हुन्छ।&rdquo;
+                                    </p>
+                                    <div class="flex items-center gap-3.5 mt-auto relative z-10">
+                                        <span class="w-11 h-11 rounded-2xl bg-brand-100 text-brand-700 font-bold text-sm flex items-center justify-center shrink-0">RS</span>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-slate-900">Rajesh Shrestha</h3>
+                                            <p class="text-xs font-medium text-slate-500">GM, Summit Hotel, Lalitpur</p>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Testimonial 2 -->
+                            <div class="testimonial-slide w-full md:w-1/2 lg:w-1/3 shrink-0 px-2.5 sm:px-3">
+                                <article
+                                    class="h-full rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass p-6 sm:p-7 flex flex-col relative overflow-hidden transition-all duration-300">
+                                    <i class="fa-solid fa-quote-right absolute -bottom-3 -right-2 text-7xl text-violet-100/60 pointer-events-none" aria-hidden="true"></i>
+                                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="5 out of 5 stars">
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 flex-grow relative z-10">
+                                        &ldquo;हामीले हाम्रो रेस्टुरेन्टका लागि बाउन्देश्वरको जार सेवा प्रयोग गर्न थालेको दुई वर्ष भयो। सेवा एकदम भरपर्दो छ र कर्मचारीहरू सहयोगी छन्।&rdquo;
+                                    </p>
+                                    <div class="flex items-center gap-3.5 mt-auto relative z-10">
+                                        <span class="w-11 h-11 rounded-2xl bg-violet-100 text-violet-700 font-bold text-sm flex items-center justify-center shrink-0">SA</span>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-slate-900">Sita Devi Adhikari</h3>
+                                            <p class="text-xs font-medium text-slate-500">Owner, Thakali Kitchen</p>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Testimonial 3 -->
+                            <div class="testimonial-slide w-full md:w-1/2 lg:w-1/3 shrink-0 px-2.5 sm:px-3">
+                                <article
+                                    class="h-full rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass p-6 sm:p-7 flex flex-col relative overflow-hidden transition-all duration-300">
+                                    <i class="fa-solid fa-quote-right absolute -bottom-3 -right-2 text-7xl text-purity-100/70 pointer-events-none" aria-hidden="true"></i>
+                                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="4.5 out of 5 stars">
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star-half-stroke" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 flex-grow relative z-10">
+                                        &ldquo;हाम्रो कर्पोरेट अफिसका लागि बाउन्देश्वरको मासिक डेलिभरी योजना निकै सजिलो छ। पानीको गुणस्तरमा कहिल्यै सम्झौता गर्नु पर्दैन।&rdquo;
+                                    </p>
+                                    <div class="flex items-center gap-3.5 mt-auto relative z-10">
+                                        <span class="w-11 h-11 rounded-2xl bg-purity-100 text-purity-700 font-bold text-sm flex items-center justify-center shrink-0">DK</span>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-slate-900">Deepa Karki</h3>
+                                            <p class="text-xs font-medium text-slate-500">HR Manager, TechNest Nepal</p>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Testimonial 4 -->
+                            <div class="testimonial-slide w-full md:w-1/2 lg:w-1/3 shrink-0 px-2.5 sm:px-3">
+                                <article
+                                    class="h-full rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass p-6 sm:p-7 flex flex-col relative overflow-hidden transition-all duration-300">
+                                    <i class="fa-solid fa-quote-right absolute -bottom-3 -right-2 text-7xl text-rose-100/70 pointer-events-none" aria-hidden="true"></i>
+                                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="5 out of 5 stars">
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 flex-grow relative z-10">
+                                        &ldquo;विवाह भोजको लागि हामीले बाउन्देश्वरबाट पानी मगाएका थियौं। समयमै डेलिभरी र उत्कृष्ट सेवाको लागि धेरै धेरै धन्यवाद।&rdquo;
+                                    </p>
+                                    <div class="flex items-center gap-3.5 mt-auto relative z-10">
+                                        <span class="w-11 h-11 rounded-2xl bg-rose-100 text-rose-700 font-bold text-sm flex items-center justify-center shrink-0">RP</span>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-slate-900">Ramesh Pandey</h3>
+                                            <p class="text-xs font-medium text-slate-500">Event Organizer</p>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Testimonial 5 -->
+                            <div class="testimonial-slide w-full md:w-1/2 lg:w-1/3 shrink-0 px-2.5 sm:px-3">
+                                <article
+                                    class="h-full rounded-3xl bg-white/75 backdrop-blur-xl border border-white/90 shadow-glass-sm hover:shadow-glass p-6 sm:p-7 flex flex-col relative overflow-hidden transition-all duration-300">
+                                    <i class="fa-solid fa-quote-right absolute -bottom-3 -right-2 text-7xl text-amber-100/70 pointer-events-none" aria-hidden="true"></i>
+                                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-4" aria-label="5 out of 5 stars">
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 flex-grow relative z-10">
+                                        &ldquo;The custom branded bottles we ordered for our corporate seminar were a huge hit. Highly recommend Baundeshwor!&rdquo;
+                                    </p>
+                                    <div class="flex items-center gap-3.5 mt-auto relative z-10">
+                                        <span class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 font-bold text-sm flex items-center justify-center shrink-0">ST</span>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-slate-900">Sunil Tamang</h3>
+                                            <p class="text-xs font-medium text-slate-500">CEO, Global Solutions</p>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desktop Floating Arrow Controls -->
+                    <button type="button" data-slider-prev aria-label="Previous testimonial"
+                        class="hidden lg:flex absolute left-0 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/85 backdrop-blur-lg border border-white text-slate-700 hover:bg-brand-600 hover:text-white hover:border-brand-600 shadow-glass items-center justify-center transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-chevron-left text-sm" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" data-slider-next aria-label="Next testimonial"
+                        class="hidden lg:flex absolute right-0 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/85 backdrop-blur-lg border border-white text-slate-700 hover:bg-brand-600 hover:text-white hover:border-brand-600 shadow-glass items-center justify-center transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-chevron-right text-sm" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <!-- Pagination Dots + Mobile-Friendly Arrows (no overlap on text!) -->
+                <div class="flex items-center justify-center gap-4 mt-8">
+                    <button type="button" data-slider-prev aria-label="Previous testimonial"
+                        class="lg:hidden w-10 h-10 rounded-full bg-white/85 border border-white text-slate-700 hover:bg-brand-600 hover:text-white shadow-glass-sm flex items-center justify-center transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-chevron-left text-xs" aria-hidden="true"></i>
+                    </button>
+
+                    <div id="testimonial-dots" class="flex items-center justify-center gap-2.5">
+                        <!-- Dots generated by js/main.js -->
+                    </div>
+
+                    <button type="button" data-slider-next aria-label="Next testimonial"
+                        class="lg:hidden w-10 h-10 rounded-full bg-white/85 border border-white text-slate-700 hover:bg-brand-600 hover:text-white shadow-glass-sm flex items-center justify-center transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Enquiry Section -->
+        <section id="contact" class="py-16 sm:py-24 relative overflow-hidden">
+            <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+                <div class="absolute bottom-0 left-1/4 w-96 h-96 rounded-full bg-brand-200/30 blur-3xl"></div>
+                <div class="absolute top-12 right-0 w-72 h-72 rounded-full bg-purity-200/25 blur-3xl"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+
+                    <!-- Contact Information Card -->
                     <div
-                        class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-secondary-400 to-secondary-600">
-                    </div>
+                        class="lg:col-span-5 rounded-3xl bg-white/75 backdrop-blur-xl border border-white/85 shadow-glass p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+                        <div>
+                            <span
+                                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50/90 border border-brand-200/70 text-brand-700 text-xs font-bold uppercase tracking-widest mb-4">
+                                <i class="fa-solid fa-envelope text-[11px]" aria-hidden="true"></i>
+                                सम्पर्क गर्नुहोस्
+                            </span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">
+                                Contact Us
+                            </h2>
+                            <p class="text-base text-slate-600 leading-relaxed mb-8">
+                                Have questions or ready to place an order? Reach out to our team and we'll respond within 24 hours.
+                            </p>
 
-                    <div id="form-success"
-                        class="hidden mb-6 bg-emerald-50 text-emerald-600 p-4 rounded-xl border border-emerald-200 font-medium">
-                        <i class="fa-solid fa-check-circle mr-2"></i> Thank you for contacting us! Your message has been
-                        sent successfully. We'll be in touch with you soon.
-                    </div>
-                    <div id="form-error"
-                        class="hidden mb-6 bg-red-50 text-red-600 p-4 rounded-xl border border-red-200 font-medium">
-                        <i class="fa-solid fa-circle-exclamation mr-2"></i> Oops! Something went wrong. Please try again
-                        after some time.
-                    </div>
-
-                    <form id="enquiry-form" action="https://apii.abinashtiwari.com.np/api/v1/enquiries" method="POST"
-                        class="space-y-6 text-left">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div>
-                                <label for="name" class="block text-sm font-bold text-gray-700 mb-2">Full Name <span
-                                        class="text-red-500">*</span></label>
-                                <input type="text" id="name" name="name" required
-                                    class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:ring-2 focus:ring-secondary-400/20 focus:border-secondary-400 outline-none transition-all text-sm"
-                                    placeholder="Ex. Ram Bahadur Chhetri">
-                            </div>
-                            <div>
-                                <label for="email" class="block text-sm font-bold text-gray-700 mb-2">Email Address
-                                    <span class="text-red-500">*</span></label>
-                                <input type="email" id="email" name="email" required
-                                    class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:ring-2 focus:ring-secondary-400/20 focus:border-secondary-400 outline-none transition-all text-sm"
-                                    placeholder="Ex. contact@yourbusiness.com">
-                            </div>
-                            <div>
-                                <label for="phone" class="block text-sm font-bold text-gray-700 mb-2">Phone Number <span
-                                        class="text-red-500">*</span></label>
-                                <div class="flex">
+                            <div class="space-y-5 mb-8">
+                                <div class="flex items-start gap-4 group">
                                     <span
-                                        class="inline-flex items-center px-4 py-3 rounded-l-xl border border-r-0 border-gray-200 bg-gray-100 text-gray-500 text-sm font-medium select-none">+977</span>
-                                    <input type="tel" id="phone" name="phone" required
-                                        class="w-full px-4 py-3 rounded-r-xl bg-gray-50 border border-gray-200 focus:ring-2 focus:ring-secondary-400/20 focus:border-secondary-400 outline-none transition-all text-sm"
-                                        placeholder="98XXXXXXXX">
+                                        class="w-11 h-11 shrink-0 rounded-2xl bg-brand-50 border border-brand-100 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center text-base transition-colors">
+                                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                    </span>
+                                    <div>
+                                        <strong class="block text-sm font-bold text-slate-900 mb-0.5">Office Address</strong>
+                                        <span class="text-sm text-slate-600">123 Water Lane, Industrial Area, City 44600</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-4 group">
+                                    <span
+                                        class="w-11 h-11 shrink-0 rounded-2xl bg-purity-50 border border-purity-100 text-purity-600 group-hover:bg-purity-600 group-hover:text-white flex items-center justify-center text-base transition-colors">
+                                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                    </span>
+                                    <div>
+                                        <strong class="block text-sm font-bold text-slate-900 mb-0.5">Phone</strong>
+                                        <a href="tel:+9779860123456" class="text-sm text-slate-600 hover:text-brand-600 transition-colors">+977 9860123456</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-4 group">
+                                    <span
+                                        class="w-11 h-11 shrink-0 rounded-2xl bg-rose-50 border border-rose-100 text-rose-500 group-hover:bg-rose-500 group-hover:text-white flex items-center justify-center text-base transition-colors">
+                                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                    </span>
+                                    <div>
+                                        <strong class="block text-sm font-bold text-slate-900 mb-0.5">Email</strong>
+                                        <a href="mailto:hello@baundeshwor.com" class="text-sm text-slate-600 hover:text-brand-600 transition-colors">hello@baundeshwor.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-4 group">
+                                    <span
+                                        class="w-11 h-11 shrink-0 rounded-2xl bg-violet-50 border border-violet-100 text-violet-600 group-hover:bg-violet-600 group-hover:text-white flex items-center justify-center text-base transition-colors">
+                                        <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                                    </span>
+                                    <div>
+                                        <strong class="block text-sm font-bold text-slate-900 mb-0.5">Working Hours</strong>
+                                        <span class="text-sm text-slate-600">Mon - Sat: 7 AM - 9 PM</span>
+                                    </div>
                                 </div>
                             </div>
-                            <div>
-                                <label for="company" class="block text-sm font-bold text-gray-700 mb-2">Company / Hotel
-                                    Name <span class="text-red-500">*</span></label>
-                                <input type="text" id="company" name="company" required
-                                    class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:ring-2 focus:ring-secondary-400/20 focus:border-secondary-400 outline-none transition-all text-sm"
-                                    placeholder="Ex. Your Business Name">
+                        </div>
+
+                        <div class="pt-6 border-t border-slate-200/70 flex items-center gap-3">
+                            <a href="#" aria-label="Facebook"
+                                class="w-10 h-10 rounded-xl bg-white/85 border border-slate-200/80 text-blue-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 flex items-center justify-center shadow-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                            </a>
+                            <a href="#" aria-label="Instagram"
+                                class="w-10 h-10 rounded-xl bg-white/85 border border-slate-200/80 text-pink-600 hover:bg-gradient-to-tr hover:from-pink-500 hover:to-amber-400 hover:text-white hover:border-transparent flex items-center justify-center shadow-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                            </a>
+                            <a href="#" aria-label="WhatsApp"
+                                class="w-10 h-10 rounded-xl bg-white/85 border border-slate-200/80 text-purity-600 hover:bg-purity-600 hover:text-white hover:border-purity-600 flex items-center justify-center shadow-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                                <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Enquiry Form Card -->
+                    <div
+                        class="lg:col-span-7 rounded-3xl bg-white/80 backdrop-blur-xl border border-white/90 shadow-glass-lg p-6 sm:p-8 lg:p-10 relative overflow-hidden">
+                        <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-brand-500 via-brand-400 to-purity-500" aria-hidden="true"></div>
+
+                        <div class="mb-6">
+                            <h3 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">Send an Enquiry</h3>
+                            <p class="text-sm text-slate-500 mt-1">Fill in your details and our team will get back to you promptly.</p>
+                        </div>
+
+                        <div id="form-success" role="status" aria-live="polite"
+                            class="hidden mb-6 flex items-start gap-3 bg-purity-50 text-purity-800 p-4 rounded-2xl border border-purity-200 text-sm font-medium">
+                            <i class="fa-solid fa-circle-check text-purity-600 text-base mt-0.5 shrink-0" aria-hidden="true"></i>
+                            <span>Thank you for contacting us! Your message has been sent successfully. We'll be in touch with you soon.</span>
+                        </div>
+
+                        <div id="form-error" role="alert" aria-live="assertive"
+                            class="hidden mb-6 flex items-start gap-3 bg-red-50 text-red-700 p-4 rounded-2xl border border-red-200 text-sm font-medium">
+                            <i class="fa-solid fa-circle-exclamation text-red-600 text-base mt-0.5 shrink-0" aria-hidden="true"></i>
+                            <span>Oops! Something went wrong. Please try again after some time.</span>
+                        </div>
+
+                        <form id="enquiry-form" action="https://apii.abinashtiwari.com.np/api/v1/enquiries" method="POST"
+                            class="space-y-5 text-left">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-sm font-semibold text-slate-700 mb-2">
+                                        Full Name <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="text" id="name" name="name" required
+                                        class="w-full px-4 py-3 rounded-xl bg-slate-50/80 border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-sm focus:bg-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all"
+                                        placeholder="Ex. Ram Bahadur Chhetri">
+                                </div>
+
+                                <div>
+                                    <label for="email" class="block text-sm font-semibold text-slate-700 mb-2">
+                                        Email Address <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="email" id="email" name="email" required
+                                        class="w-full px-4 py-3 rounded-xl bg-slate-50/80 border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-sm focus:bg-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all"
+                                        placeholder="Ex. contact@yourbusiness.com">
+                                </div>
+
+                                <div>
+                                    <label for="phone" class="block text-sm font-semibold text-slate-700 mb-2">
+                                        Phone Number <span class="text-red-500">*</span>
+                                    </label>
+                                    <div class="flex rounded-xl overflow-hidden border border-slate-200/90 bg-slate-50/80 focus-within:bg-white focus-within:border-brand-500 focus-within:ring-4 focus-within:ring-brand-500/15 transition-all">
+                                        <span class="inline-flex items-center px-3.5 bg-slate-100/90 border-r border-slate-200/90 text-slate-600 text-sm font-semibold select-none">
+                                            +977
+                                        </span>
+                                        <input type="tel" id="phone" name="phone" required
+                                            class="w-full px-4 py-3 bg-transparent text-slate-900 placeholder:text-slate-400 text-sm outline-none"
+                                            placeholder="98XXXXXXXX">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="company" class="block text-sm font-semibold text-slate-700 mb-2">
+                                        Company / Hotel Name <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="text" id="company" name="company" required
+                                        class="w-full px-4 py-3 rounded-xl bg-slate-50/80 border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-sm focus:bg-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all"
+                                        placeholder="Ex. Your Business Name">
+                                </div>
                             </div>
-                        </div>
-                        <div>
-                            <label for="service" class="block text-sm font-bold text-gray-700 mb-2">Service Interested
-                                In <span class="text-red-500">*</span></label>
-                            <select id="service" name="service" required
-                                class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:ring-2 focus:ring-secondary-400/20 focus:border-secondary-400 outline-none transition-all text-sm">
-                                <option value="" disabled selected>-- Select Service --</option>
-                                <option value="CUSTOM_BRANDING">Custom Branding</option>
-                                <option value="JAR_SERVICE">Jar Service</option>
-                                <option value="EVENT_PACKAGES">Event Packages</option>
-                                <option value="MONTHLY_DELIVERY">Monthly Delivery</option>
-                                <option value="BULK_ORDER">Bulk Order</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="message" class="block text-sm font-bold text-gray-700 mb-2">Message <span
-                                    class="text-red-500">*</span></label>
-                            <textarea id="message" name="message" rows="4" required
-                                class="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 focus:ring-2 focus:ring-secondary-400/20 focus:border-secondary-400 outline-none transition-all text-sm"
-                                placeholder="Please describe your requirements..."></textarea>
-                        </div>
-                        <button type="submit" id="submit-btn"
-                            class="w-full bg-secondary-500 hover:bg-secondary-600 text-white py-4 rounded-xl font-bold text-lg flex justify-center items-center gap-2 shadow-lg shadow-secondary-500/30 transition-all active:scale-95">
-                            <span>Send Message</span>
-                            <i id="submit-spinner" class="fas fa-spinner fa-spin hidden"></i>
-                        </button>
-                    </form>
+
+                            <div>
+                                <label for="service" class="block text-sm font-semibold text-slate-700 mb-2">
+                                    Service Interested In <span class="text-red-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <select id="service" name="service" required
+                                        class="w-full appearance-none px-4 py-3 pr-10 rounded-xl bg-slate-50/80 border border-slate-200/90 text-slate-900 text-sm focus:bg-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all">
+                                        <option value="" disabled selected>-- Select Service --</option>
+                                        <option value="CUSTOM_BRANDING">Custom Branding</option>
+                                        <option value="JAR_SERVICE">Jar Service</option>
+                                        <option value="EVENT_PACKAGES">Event Packages</option>
+                                        <option value="MONTHLY_DELIVERY">Monthly Delivery</option>
+                                        <option value="BULK_ORDER">Bulk Order</option>
+                                    </select>
+                                    <i class="fa-solid fa-chevron-down text-xs text-slate-400 absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-semibold text-slate-700 mb-2">
+                                    Message <span class="text-red-500">*</span>
+                                </label>
+                                <textarea id="message" name="message" rows="4" required
+                                    class="w-full px-4 py-3 rounded-xl bg-slate-50/80 border border-slate-200/90 text-slate-900 placeholder:text-slate-400 text-sm focus:bg-white focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 outline-none transition-all resize-y"
+                                    placeholder="Please describe your requirements..."></textarea>
+                            </div>
+
+                            <button type="submit" id="submit-btn"
+                                class="w-full py-4 rounded-2xl bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-btn-brand hover:shadow-btn-brand-lg active:scale-[0.99] transition-all duration-200 disabled:opacity-70 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2">
+                                <span>Send Message</span>
+                                <i id="submit-spinner" class="fa-solid fa-spinner fa-spin hidden" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-gray-200 pt-16 pb-8">
+    <footer class="bg-white/75 backdrop-blur-xl border-t border-white/90 pt-14 pb-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-                <div class="col-span-1 md:col-span-1">
-                    <div class="flex items-center gap-2 mb-6">
-                        <div
-                            class="w-8 h-8 rounded-lg bg-secondary-500 flex items-center justify-center text-white shadow-sm">
-                            <i class="fa-solid fa-droplet text-sm"></i>
-                        </div>
-                        <span class="font-bold text-xl text-gray-900 tracking-tight">Baundeshwor</span>
-                    </div>
-                    <p class="text-gray-500 text-sm leading-relaxed">
-                        Empowering your digital journey with innovative solutions and seamless experiences.
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+                <!-- Brand Summary -->
+                <div class="sm:col-span-2 lg:col-span-1">
+                    <a href="index.html" class="inline-flex items-center gap-2.5 mb-4">
+                        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white shadow-btn-brand">
+                            <i class="fa-solid fa-droplet text-sm" aria-hidden="true"></i>
+                        </span>
+                        <span class="font-extrabold text-xl text-slate-900 tracking-tight">Baundeshwor</span>
+                    </a>
+                    <p class="text-sm text-slate-500 leading-relaxed max-w-xs">
+                        ISO 9001 certified water supply and custom branded bottles delivered fresh daily across Kathmandu Valley.
                     </p>
                 </div>
-                
-                <div class="col-span-1 md:col-span-2 grid grid-cols-2 gap-8">
-                    <div>
-                        <h4 class="font-bold text-gray-900 mb-6">Quick Links</h4>
-                        <ul class="space-y-4 text-sm text-gray-500">
-                            <li><a href="index.html" class="hover:text-secondary-600 transition-colors flex items-center gap-2 group"><i class="fa-solid fa-chevron-right text-[10px] text-gray-300 group-hover:text-secondary-500 transition-colors"></i> Home</a></li>
-                            <li><a href="#services" class="hover:text-secondary-600 transition-colors flex items-center gap-2 group"><i class="fa-solid fa-chevron-right text-[10px] text-gray-300 group-hover:text-secondary-500 transition-colors"></i> Services</a></li>
-                            <li><a href="#founder" class="hover:text-secondary-600 transition-colors flex items-center gap-2 group"><i class="fa-solid fa-chevron-right text-[10px] text-gray-300 group-hover:text-secondary-500 transition-colors"></i> About Founder</a></li>
-                            <li><a href="#contact" class="hover:text-secondary-600 transition-colors flex items-center gap-2 group"><i class="fa-solid fa-chevron-right text-[10px] text-gray-300 group-hover:text-secondary-500 transition-colors"></i> Contact Us</a></li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 class="font-bold text-gray-900 mb-6">Legal</h4>
-                        <ul class="space-y-4 text-sm text-gray-500">
-                            <li><a href="privacy-policy.html" class="hover:text-secondary-600 transition-colors flex items-center gap-2 group"><i class="fa-solid fa-chevron-right text-[10px] text-gray-300 group-hover:text-secondary-500 transition-colors"></i> Privacy
-                                    Policy</a></li>
-                            <li><a href="terms-of-service.html" class="hover:text-secondary-600 transition-colors flex items-center gap-2 group"><i class="fa-solid fa-chevron-right text-[10px] text-gray-300 group-hover:text-secondary-500 transition-colors"></i> Terms of
-                                    Service</a></li>
-                        </ul>
-                    </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-5">Quick Links</h4>
+                    <ul class="space-y-3 text-sm font-medium text-slate-500">
+                        <li>
+                            <a href="#home" class="inline-flex items-center gap-2 hover:text-brand-600 transition-colors">
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-300" aria-hidden="true"></i>
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#services" class="inline-flex items-center gap-2 hover:text-brand-600 transition-colors">
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-300" aria-hidden="true"></i>
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#products" class="inline-flex items-center gap-2 hover:text-brand-600 transition-colors">
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-300" aria-hidden="true"></i>
+                                Products
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#founder" class="inline-flex items-center gap-2 hover:text-brand-600 transition-colors">
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-300" aria-hidden="true"></i>
+                                About Founder
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#contact" class="inline-flex items-center gap-2 hover:text-brand-600 transition-colors">
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-300" aria-hidden="true"></i>
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
                 </div>
 
-                <div class="col-span-1 md:col-span-1">
-                    <h4 class="font-bold text-gray-900 mb-6">Follow Us</h4>
-                    <div class="flex space-x-4">
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center text-[#1877F2] hover:bg-[#1877F2] hover:text-white hover:border-[#1877F2] transition-all shadow-sm hover:shadow-md hover:-translate-y-1">
-                            <i class="fab fa-facebook-f"></i>
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-5">Legal</h4>
+                    <ul class="space-y-3 text-sm font-medium text-slate-500">
+                        <li>
+                            <a href="privacy-policy.html" class="inline-flex items-center gap-2 hover:text-brand-600 transition-colors">
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-300" aria-hidden="true"></i>
+                                Privacy Policy
+                            </a>
+                        </li>
+                        <li>
+                            <a href="terms-of-service.html" class="inline-flex items-center gap-2 hover:text-brand-600 transition-colors">
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-300" aria-hidden="true"></i>
+                                Terms of Service
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Follow Us -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-5">Follow Us</h4>
+                    <div class="flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 text-blue-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
                         </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center text-[#E1306C] hover:bg-gradient-to-tr hover:from-pink-500 hover:to-orange-400 hover:text-white hover:border-transparent transition-all shadow-sm hover:shadow-md hover:-translate-y-1">
-                            <i class="fab fa-instagram"></i>
+                        <a href="#" aria-label="Instagram"
+                            class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 text-pink-600 hover:bg-gradient-to-tr hover:from-pink-500 hover:to-amber-400 hover:text-white hover:border-transparent flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                         </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center text-black hover:bg-black hover:text-white hover:border-black transition-all shadow-sm hover:shadow-md hover:-translate-y-1">
-                            <i class="fab fa-tiktok"></i>
+                        <a href="#" aria-label="TikTok"
+                            class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 text-slate-900 hover:bg-slate-900 hover:text-white hover:border-slate-900 flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
             </div>
-            <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-gray-400 text-sm">© 2026 Baundeshwor. All rights reserved.</p>
+
+            <div class="border-t border-slate-200/70 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-500">
+                <p>&copy; 2026 Baundeshwor Udhyog Pvt. Ltd. All rights reserved.</p>
+                <p class="inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-droplet text-brand-500 text-xs" aria-hidden="true"></i>
+                    Kathmandu Valley, Nepal
+                </p>
             </div>
         </div>
     </footer>
 
-    <script src="js/enquiry.js"></script>
-
-    <!-- Back to top button -->
-    <button id="back-to-top"
-        class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-secondary-500 text-white shadow-lg shadow-secondary-500/30 flex items-center justify-center opacity-0 translate-y-10 pointer-events-none transition-all duration-300 z-50 hover:bg-secondary-600 hover:-translate-y-1">
-        <i class="fa-solid fa-arrow-up"></i>
+    <!-- Back to Top Button -->
+    <button type="button" id="back-to-top" aria-label="Back to top"
+        class="fixed bottom-6 right-6 w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white shadow-btn-brand hover:shadow-btn-brand-lg flex items-center justify-center opacity-0 translate-y-6 pointer-events-none transition-all duration-300 z-40 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2">
+        <i class="fa-solid fa-arrow-up text-sm" aria-hidden="true"></i>
     </button>
 
-    <script>
-        // Mobile Menu Toggle logic
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-
-        let isMenuOpen = false;
-
-        function toggleMenu() {
-            isMenuOpen = !isMenuOpen;
-            if (isMenuOpen) {
-                mobileMenu.classList.remove('translate-x-full');
-                mobileMenuIcon.classList.remove('fa-bars');
-                mobileMenuIcon.classList.add('fa-xmark');
-                document.body.classList.add('overflow-hidden');
-            } else {
-                mobileMenu.classList.add('translate-x-full');
-                mobileMenuIcon.classList.remove('fa-xmark');
-                mobileMenuIcon.classList.add('fa-bars');
-                document.body.classList.remove('overflow-hidden');
-            }
-        }
-
-        mobileMenuBtn.addEventListener('click', toggleMenu);
-
-        // Close menu when clicking a link
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                if (isMenuOpen) toggleMenu();
-            });
-        });
-
-        // Testimonial Auto Slider logic
-        document.addEventListener('DOMContentLoaded', () => {
-            const slider = document.getElementById('testimonial-slider');
-            const slides = document.querySelectorAll('.testimonial-slide');
-            const dotsContainer = document.getElementById('testimonial-dots');
-
-            if (!slider || slides.length === 0) return;
-
-            let currentIndex = 0;
-            const totalSlides = slides.length;
-
-            // Calculate how many slides are visible based on screen size
-            const getVisibleSlides = () => {
-                if (window.innerWidth >= 1024) return 3; // lg
-                if (window.innerWidth >= 768) return 2;  // md
-                return 1; // sm
-            };
-
-            // Generate dots based on total groups of slides
-            const renderDots = () => {
-                dotsContainer.innerHTML = '';
-                const visible = getVisibleSlides();
-                const numDots = Math.ceil((totalSlides - visible) + 1);
-
-                for (let i = 0; i < numDots; i++) {
-                    const dot = document.createElement('button');
-                    dot.className = `w-2.5 h-2.5 rounded-full transition-all duration-300 ${i === currentIndex ? 'bg-secondary-500 w-8' : 'bg-gray-300 hover:bg-secondary-300'}`;
-                    dot.addEventListener('click', () => goToSlide(i));
-                    dotsContainer.appendChild(dot);
-                }
-            };
-
-            const goToSlide = (index) => {
-                const visible = getVisibleSlides();
-                const maxIndex = Math.max(0, totalSlides - visible);
-                currentIndex = Math.min(Math.max(0, index), maxIndex);
-
-                const slideWidth = slides[0].offsetWidth;
-                slider.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
-
-                // Update active dot
-                Array.from(dotsContainer.children).forEach((dot, i) => {
-                    dot.className = `w-2.5 h-2.5 rounded-full transition-all duration-300 ${i === currentIndex ? 'bg-secondary-500 w-8' : 'bg-gray-300 hover:bg-secondary-300'}`;
-                });
-            };
-
-            // Auto slide every 4 seconds
-            let slideInterval;
-            const startAutoSlide = () => {
-                clearInterval(slideInterval);
-                slideInterval = setInterval(() => {
-                    const visible = getVisibleSlides();
-                    const maxIndex = Math.max(0, totalSlides - visible);
-                    let nextIndex = currentIndex + 1;
-                    if (nextIndex > maxIndex) nextIndex = 0;
-                    goToSlide(nextIndex);
-                }, 4000);
-            };
-
-            // Touch and Drag variables
-            let isDragging = false;
-            let startPos = 0;
-            let currentTranslate = 0;
-            let prevTranslate = 0;
-            let animationID;
-
-            const getPositionX = (event) => {
-                return event.type.includes('mouse') ? event.pageX : event.touches[0].clientX;
-            };
-
-            const touchStart = (event) => {
-                isDragging = true;
-                startPos = getPositionX(event);
-                clearInterval(slideInterval);
-                slider.style.transition = 'none';
-
-                // Calculate current translate
-                const slideWidth = slides[0].offsetWidth;
-                prevTranslate = -(currentIndex * slideWidth);
-            };
-
-            const touchMove = (event) => {
-                if (!isDragging) return;
-                const currentPosition = getPositionX(event);
-                const diff = currentPosition - startPos;
-                currentTranslate = prevTranslate + diff;
-                slider.style.transform = `translateX(${currentTranslate}px)`;
-            };
-
-            const touchEnd = () => {
-                isDragging = false;
-                slider.style.transition = 'transform 0.7s ease-in-out';
-
-                const movedBy = currentTranslate - prevTranslate;
-                const slideWidth = slides[0].offsetWidth;
-                const visible = getVisibleSlides();
-                const maxIndex = Math.max(0, totalSlides - visible);
-
-                // Determine if dragged enough to change slide
-                if (movedBy < -50 && currentIndex < maxIndex) {
-                    currentIndex += 1;
-                } else if (movedBy > 50 && currentIndex > 0) {
-                    currentIndex -= 1;
-                }
-
-                goToSlide(currentIndex);
-                startAutoSlide();
-            };
-
-            // Event Listeners for Drag/Touch
-            slider.addEventListener('mousedown', touchStart);
-            slider.addEventListener('touchstart', touchStart, { passive: true });
-            slider.addEventListener('mouseup', touchEnd);
-            slider.addEventListener('touchend', touchEnd);
-            slider.addEventListener('mouseleave', () => { if (isDragging) touchEnd(); });
-            slider.addEventListener('mousemove', touchMove);
-            slider.addEventListener('touchmove', touchMove, { passive: true });
-
-            // Navigation Buttons
-            const prevBtn = document.getElementById('prev-testimonial');
-            const nextBtn = document.getElementById('next-testimonial');
-            
-            if (prevBtn && nextBtn) {
-                prevBtn.addEventListener('click', () => {
-                    clearInterval(slideInterval);
-                    const visible = getVisibleSlides();
-                    const maxIndex = Math.max(0, totalSlides - visible);
-                    let prevIndex = currentIndex - 1;
-                    if (prevIndex < 0) prevIndex = maxIndex;
-                    goToSlide(prevIndex);
-                    startAutoSlide();
-                });
-                
-                nextBtn.addEventListener('click', () => {
-                    clearInterval(slideInterval);
-                    const visible = getVisibleSlides();
-                    const maxIndex = Math.max(0, totalSlides - visible);
-                    let nextIndex = currentIndex + 1;
-                    if (nextIndex > maxIndex) nextIndex = 0;
-                    goToSlide(nextIndex);
-                    startAutoSlide();
-                });
-            }
-
-            // Handle resize
-            window.addEventListener('resize', () => {
-                renderDots();
-                goToSlide(currentIndex);
-            });
-
-            // Pause on hover
-            slider.addEventListener('mouseenter', () => clearInterval(slideInterval));
-            slider.addEventListener('mouseleave', () => { if (!isDragging) startAutoSlide(); });
-
-            // Prevent drag on images/links inside slider
-            slides.forEach(slide => {
-                slide.addEventListener('dragstart', (e) => e.preventDefault());
-            });
-
-            // Initialize
-            renderDots();
-            goToSlide(0);
-            startAutoSlide();
-        });
-
-        // ScrollSpy logic for Active Nav Links
-        document.addEventListener('DOMContentLoaded', () => {
-            const sections = document.querySelectorAll('section');
-            const navLinks = document.querySelectorAll('.desktop-nav-link');
-
-            window.addEventListener('scroll', () => {
-                let current = 'home';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.clientHeight;
-                    // Adjusted offset for sticky header
-                    if (window.scrollY >= (sectionTop - 100)) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                // Back to top button visibility
-                const backToTopBtn = document.getElementById('back-to-top');
-                if (window.scrollY > 500) {
-                    backToTopBtn.classList.remove('opacity-0', 'translate-y-10', 'pointer-events-none');
-                    backToTopBtn.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
-                } else {
-                    backToTopBtn.classList.add('opacity-0', 'translate-y-10', 'pointer-events-none');
-                    backToTopBtn.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
-                }
-
-                navLinks.forEach(link => {
-                    link.classList.remove('text-secondary-600', 'font-bold');
-                    link.classList.add('text-gray-700', 'font-semibold');
-                    link.querySelector('span').classList.remove('w-full');
-                    link.querySelector('span').classList.add('w-0');
-
-                    if (link.getAttribute('href').includes(current)) {
-                        link.classList.add('text-secondary-600', 'font-bold');
-                        link.classList.remove('text-gray-700', 'font-semibold');
-                        link.querySelector('span').classList.remove('w-0');
-                        link.querySelector('span').classList.add('w-full');
-                    }
-                });
-            });
-
-            // Back to top scroll logic
-            document.getElementById('back-to-top').addEventListener('click', () => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
-        });
-
-        // Auto-increment stats logic
-        document.addEventListener('DOMContentLoaded', () => {
-            const counters = document.querySelectorAll('.stat-counter');
-            let hasAnimated = false;
-            
-            const animateCounters = () => {
-                counters.forEach(counter => {
-                    const target = +counter.getAttribute('data-target');
-                    const duration = 2000; // 2 seconds
-                    const increment = target / (duration / 16); // ~60 fps
-                    
-                    let current = 0;
-                    const updateCounter = () => {
-                        current += increment;
-                        if (current < target) {
-                            counter.innerText = Math.ceil(current);
-                            requestAnimationFrame(updateCounter);
-                        } else {
-                            counter.innerText = target;
-                        }
-                    };
-                    updateCounter();
-                });
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                if (entries[0].isIntersecting && !hasAnimated) {
-                    hasAnimated = true;
-                    animateCounters();
-                }
-            }, { threshold: 0.5 });
-            
-            if (counters.length > 0) {
-                observer.observe(counters[0].closest('.grid'));
-            }
-        });
-
-        // Slow smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
-                
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    e.preventDefault();
-                    
-                    // Account for sticky header height (approx 80px)
-                    const headerOffset = 80;
-                    const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - headerOffset;
-                    const startPosition = window.pageYOffset;
-                    const distance = targetPosition - startPosition;
-                    const duration = 1200; // 1.2 seconds for slow smooth scroll
-                    let start = null;
-                    
-                    window.requestAnimationFrame(function step(timestamp) {
-                        if (!start) start = timestamp;
-                        const progress = timestamp - start;
-                        const timeFraction = Math.min(progress / duration, 1);
-                        
-                        // easeInOutQuad easing function for smooth acceleration and deceleration
-                        const ease = timeFraction < 0.5 
-                            ? 2 * timeFraction * timeFraction 
-                            : 1 - Math.pow(-2 * timeFraction + 2, 2) / 2;
-                            
-                        window.scrollTo(0, startPosition + distance * ease);
-                        
-                        if (timeFraction < 1) {
-                            window.requestAnimationFrame(step);
-                        } else {
-                            window.scrollTo(0, targetPosition);
-                        }
-                    });
-                }
-            });
-        });
-    </script>
+    <script src="js/main.js"></script>
+    <script src="js/enquiry.js"></script>
 </body>
 
 </html>
