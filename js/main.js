@@ -21,6 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initProductCarouselDots();
     initTestimonialSlider();
     initProductServicePrefill();
+    initMessageCharCounter();
     initFormFeedbackScroll();
     initScrollReveal();
     initSmoothAnchorScroll();
@@ -674,6 +675,40 @@ function initProductCarouselDots() {
     );
 
     updateActiveDot();
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Live Character Counter for Enquiry Message (Max 2000 chars)               */
+/* -------------------------------------------------------------------------- */
+function initMessageCharCounter() {
+    const textarea = document.getElementById('message');
+    const counter = document.getElementById('message-counter');
+    const form = document.getElementById('enquiry-form');
+    if (!textarea || !counter) return;
+
+    const max = Number(textarea.getAttribute('maxlength')) || 2000;
+
+    const updateCounter = () => {
+        const len = textarea.value.length;
+        counter.textContent = `${len} / ${max}`;
+
+        if (len >= max) {
+            counter.classList.add('text-red-600', 'font-bold');
+            counter.classList.remove('text-amber-600', 'text-slate-400');
+        } else if (len >= max * 0.9) {
+            counter.classList.add('text-amber-600', 'font-semibold');
+            counter.classList.remove('text-red-600', 'font-bold', 'text-slate-400');
+        } else {
+            counter.classList.add('text-slate-400');
+            counter.classList.remove('text-red-600', 'font-bold', 'text-amber-600', 'font-semibold');
+        }
+    };
+
+    textarea.addEventListener('input', updateCounter);
+    if (form) {
+        form.addEventListener('reset', () => setTimeout(updateCounter, 0));
+    }
+    updateCounter();
 }
 
 /* -------------------------------------------------------------------------- */
