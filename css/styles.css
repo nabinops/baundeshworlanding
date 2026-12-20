@@ -41,6 +41,12 @@ html {
     transform: translateY(0);
 }
 
+/* Seamless hero jar blend (feathers soft studio edges into the hero gradient) */
+.jar-cutout {
+    mask-image: radial-gradient(ellipse 68% 82% at 50% 50%, #000 58%, transparent 94%);
+    -webkit-mask-image: radial-gradient(ellipse 68% 82% at 50% 50%, #000 58%, transparent 94%);
+}
+
 /* Reduced motion support for accessibility */
 @media (prefers-reduced-motion: reduce) {
     html {
