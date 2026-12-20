@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body class="font-sans antialiased bg-canvas text-slate-700 overflow-x-hidden selection:bg-brand-100 selection:text-brand-900 min-h-screen flex flex-col">
+<body class="font-sans antialiased bg-canvas text-slate-700 overflow-x-hidden pb-24 md:pb-0 selection:bg-brand-100 selection:text-brand-900 min-h-screen flex flex-col">
 
     <!-- Floating Liquidmorphism Navbar -->
     <header class="fixed top-0 inset-x-0 z-50 px-3 sm:px-6 pt-3 sm:pt-4 pointer-events-none">
@@ -63,24 +63,41 @@
         </nav>
     </header>
 
-    <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" aria-hidden="true"
-        class="fixed inset-0 z-40 md:hidden bg-white/95 backdrop-blur-2xl transform translate-x-full opacity-0 pointer-events-none transition-all duration-300 ease-out flex flex-col justify-center px-6 py-24">
-        <div class="w-full max-w-sm mx-auto flex flex-col gap-3">
+    <!-- Mobile Bottom-Sheet Backdrop -->
+    <div id="mobile-menu-backdrop" aria-hidden="true"
+        class="fixed inset-0 z-[55] md:hidden bg-slate-900/25 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+    <!-- Mobile Bottom-Sheet Navigation Drawer -->
+    <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true"
+        class="fixed inset-x-0 bottom-0 z-[60] md:hidden max-h-[80vh] overflow-y-auto rounded-t-[2rem] bg-white/95 backdrop-blur-2xl border-t border-white shadow-glass-lg transform translate-y-full opacity-0 pointer-events-none transition-all duration-300 ease-out px-5 pt-3 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+        <div class="w-12 h-1.5 rounded-full bg-slate-300/80 mx-auto mb-4" aria-hidden="true"></div>
+        <div class="flex items-center justify-between mb-4 px-1">
+            <span class="text-sm font-extrabold uppercase tracking-wider text-slate-500">Menu</span>
+            <button type="button" id="mobile-menu-close" aria-label="Close navigation menu"
+                class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-sm" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="grid grid-cols-1 gap-2">
             <a href="index.html"
-                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 border border-slate-100 text-slate-800 text-lg font-semibold">
+                class="mobile-link flex items-center justify-between px-4 py-3.5 rounded-2xl bg-slate-50/90 border border-slate-100 text-slate-800 text-base font-semibold">
                 <span class="flex items-center gap-3"><i class="fa-solid fa-house w-5 text-center text-brand-500" aria-hidden="true"></i> Home</span>
                 <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
             </a>
             <a href="privacy-policy.html"
-                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-slate-50/80 border border-slate-100 text-slate-800 text-lg font-semibold">
+                class="mobile-link flex items-center justify-between px-4 py-3.5 rounded-2xl bg-slate-50/90 border border-slate-100 text-slate-800 text-base font-semibold">
                 <span class="flex items-center gap-3"><i class="fa-solid fa-shield-halved w-5 text-center text-brand-500" aria-hidden="true"></i> Privacy Policy</span>
                 <i class="fa-solid fa-chevron-right text-xs opacity-40" aria-hidden="true"></i>
             </a>
             <a href="terms-of-service.html"
-                class="mobile-link flex items-center justify-between px-5 py-4 rounded-2xl bg-brand-50/90 border border-brand-100 text-brand-700 text-lg font-bold">
+                class="mobile-link flex items-center justify-between px-4 py-3.5 rounded-2xl bg-brand-50/90 border border-brand-100 text-brand-700 text-base font-bold">
                 <span class="flex items-center gap-3"><i class="fa-solid fa-file-contract w-5 text-center" aria-hidden="true"></i> Terms of Service</span>
                 <i class="fa-solid fa-chevron-right text-xs opacity-60" aria-hidden="true"></i>
+            </a>
+            <a href="index.html#contact"
+                class="mobile-link mt-2 flex items-center justify-center gap-2 py-3.5 rounded-2xl bg-gradient-to-r from-brand-500 to-brand-600 text-white text-sm font-bold shadow-btn-brand">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                <span>Contact Us</span>
             </a>
         </div>
     </div>
@@ -212,6 +229,30 @@
             <p class="text-slate-500 text-xs sm:text-sm">&copy; 2026 Baundeshwor Udhyog Pvt. Ltd. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- Mobile Sticky Bottom Navigation Bar -->
+    <nav aria-label="Mobile quick navigation"
+        class="md:hidden fixed bottom-0 inset-x-0 z-40 px-3 pt-2 pb-[max(0.6rem,env(safe-area-inset-bottom))] pointer-events-none">
+        <div
+            class="pointer-events-auto max-w-md mx-auto grid grid-cols-4 items-center rounded-2xl bg-white/85 backdrop-blur-2xl border border-white/90 shadow-glass-lg px-1.5 py-1.5">
+            <a href="index.html" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl text-slate-500">
+                <span class="w-10 h-7 rounded-xl flex items-center justify-center"><i class="fa-solid fa-house text-sm" aria-hidden="true"></i></span>
+                <span class="text-[11px] font-semibold leading-none mt-0.5">Home</span>
+            </a>
+            <a href="privacy-policy.html" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl text-slate-500">
+                <span class="w-10 h-7 rounded-xl flex items-center justify-center"><i class="fa-solid fa-shield-halved text-sm" aria-hidden="true"></i></span>
+                <span class="text-[11px] font-semibold leading-none mt-0.5">Privacy</span>
+            </a>
+            <a href="terms-of-service.html" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl text-brand-700">
+                <span class="w-10 h-7 rounded-xl bg-brand-100/90 text-brand-700 flex items-center justify-center"><i class="fa-solid fa-file-contract text-sm" aria-hidden="true"></i></span>
+                <span class="text-[11px] font-bold leading-none mt-0.5">Terms</span>
+            </a>
+            <a href="index.html#contact" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl text-slate-500">
+                <span class="w-10 h-7 rounded-xl flex items-center justify-center"><i class="fa-solid fa-paper-plane text-sm" aria-hidden="true"></i></span>
+                <span class="text-[11px] font-semibold leading-none mt-0.5">Contact</span>
+            </a>
+        </div>
+    </nav>
 
     <script src="js/main.js"></script>
 </body>
