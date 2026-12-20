@@ -21,15 +21,35 @@ html {
 .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
 }
 .no-scrollbar::-webkit-scrollbar {
     display: none;
+}
+
+/* Subtle scroll-reveal (progressive enhancement: visible if JS is disabled) */
+.reveal-item {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 /* Reduced motion support for accessibility */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
+    }
+
+    .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
     }
 
     *,
